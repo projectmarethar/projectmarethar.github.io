@@ -11,5 +11,5 @@ __pycache__/
 sources/**/*.pdf
 sources/**/*.epub
 sources/**/*.odt
-sources/**/*.typ
+sources/*/marethar_*.typ
 sources/**/*_files/
