@@ -1,0 +1,7 @@
+---
+title: "License"
+---
+
+The books of the Marethar are released under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) license (CC BY-SA 4.0). You may copy, adapt and share them, also for commercial use, if you credit the source and release your work under the same license.
+
+The fonts are EB Garamond and Cinzel, both under the SIL Open Font License (`fonts/`).

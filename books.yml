@@ -1,0 +1,38 @@
+# The books of the site. scripts/build_pages.py reads this file.
+#
+# id       the name of the publication; also the release tag prefix (<id>-v<version>)
+# source   the Markdown file in sources/, synced from the private repo
+# slug     the folder of the book on the site (books/<slug>/)
+# split    1: one page for each level-1 heading (a chapter)
+# blurb    one line for the book list
+
+books:
+  - id: marethar_compendium
+    source: sources/marethar_compendium/marethar_compendium.md
+    slug: compendium
+    split: 1
+    blurb: "How the world works: the sea and the lands, time, cultures, nations, faiths, magic, economy, organizations."
+
+  - id: marethar_portolan
+    source: sources/marethar_portolan/marethar_portolan.md
+    slug: portolan
+    split: 1
+    blurb: "Cities and lesser places, ports, sea routes, distances and travel times."
+
+  - id: marethar_portraits
+    source: sources/marethar_portraits/marethar_portraits.md
+    slug: portraits
+    split: 1
+    blurb: "The sovereigns of the eleven states and the figures who matter today."
+
+  - id: marethar_daybook
+    source: sources/marethar_daybook/marethar_daybook.md
+    slug: daybook
+    split: 1
+    blurb: "The table, dress, feasts and leisure of the six cultures, and the customs they share."
+
+  - id: marethar_tongues
+    source: sources/marethar_tongues/marethar_tongues.md
+    slug: tongues
+    split: 1
+    blurb: "Languages and scripts, names by culture, titles and forms of address."

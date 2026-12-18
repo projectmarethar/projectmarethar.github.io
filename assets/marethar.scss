@@ -1,0 +1,60 @@
+/*-- scss:defaults --*/
+
+// The trade dress of the books (typst-template.typ of the sources): warm paper, dark ink,
+// sea-blue titles in Cinzel, EB Garamond for the text, tables with light bands, thin rules.
+$paper: #f7f3ec;
+$ink: #2b2621;
+$sea: #1f4e5f;
+$rule: #b9ad98;
+$band: #f1ece3;
+
+$body-bg: $paper;
+$body-color: $ink;
+$primary: $sea;
+$link-color: #8a3b24;
+$link-hover-color: $sea;
+
+$font-family-base: "EB Garamond", Garamond, Georgia, serif;
+$font-family-sans-serif: "EB Garamond", Garamond, Georgia, serif;
+$headings-font-family: "Cinzel", Georgia, serif;
+$headings-font-weight: 400;
+$headings-color: $sea;
+$font-size-base: 1.15rem;
+$line-height-base: 1.65;
+
+$navbar-bg: $paper;
+$navbar-fg: $sea;
+$navbar-hl: #8a3b24;
+$footer-bg: $sea;
+$footer-fg: $paper;
+$sidebar-bg: $paper;
+$sidebar-fg: $ink;
+$sidebar-hl: #8a3b24;
+$border-color: #ddd4c5;
+$table-border-color: transparent;
+$hr-border-color: $rule;
+
+/*-- scss:rules --*/
+
+.navbar { border-bottom: 0.5px solid $rule; box-shadow: none; }
+.navbar-title { font-family: "Cinzel", Georgia, serif; font-weight: 400; letter-spacing: 0.04em; }
+.navbar .nav-link { font-family: "Cinzel", Georgia, serif; font-size: 0.95rem; }
+
+main.content { max-width: 44rem; }
+main.content p, main.content li { text-align: justify; hyphens: auto; }
+
+h1.title, .quarto-title .title { font-family: "Cinzel", Georgia, serif; color: $sea; }
+.quarto-title .subtitle { font-style: italic; font-family: "EB Garamond", Georgia, serif; }
+
+table { font-size: 0.95rem; }
+table thead th { border-bottom: 0.6px solid $rule !important; font-weight: 600; }
+table tbody tr:nth-child(even) { background: $band; }
+
+.frontispiece { text-align: center; margin: 3rem 0 2rem; }
+.frontispiece .fp-title { display: block; font-family: "Cinzel", Georgia, serif; font-size: 2.2rem; color: $sea; line-height: 1.2; }
+.frontispiece .fp-subtitle { display: block; font-style: italic; font-size: 1.25rem; margin-top: 0.6rem; }
+.frontispiece .fp-version { display: block; font-family: "Cinzel", Georgia, serif; font-size: 0.85rem; letter-spacing: 0.08em; margin-top: 1.2rem; }
+.frontispiece::after { content: ""; display: block; width: 6rem; margin: 1.5rem auto 0; border-top: 0.6px solid $rule; }
+
+.latest-change, .book-downloads { text-align: center; font-size: 1rem; margin: 0.5rem 0; }
+.book-list h2 { margin-top: 2rem; }

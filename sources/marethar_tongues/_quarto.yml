@@ -1,0 +1,15 @@
+# Quarto settings of the public editions. tools/build.py --publish copies this file beside
+# each book; the public repo renders PDF (Typst), EPUB and ODT from it.
+format:
+  typst:
+    toc: true
+    toc-depth: 2
+    toc-title: Contents
+    number-sections: false
+    fontsize: 10.5pt
+    template: typst-template.typ
+  epub:
+    toc: true
+    toc-depth: 2
+  odt:
+    toc: true

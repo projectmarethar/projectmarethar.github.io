@@ -1,0 +1,19 @@
+---
+title: "About"
+---
+
+The Marethar is a world in the tradition of historical fantasy: a sea that weighs like the Mediterranean of the sixteenth century, with its own peoples, faiths and quarrels. It began as a setting for tabletop role-playing games. Today it is a world for prose fiction, and these books are its canon.
+
+## The Books
+
+The Compendium says how the world works. The companion books hold what is too detailed for it: places in the Portolan, people in the Portraits, daily life in the Daybook, languages and names in Tongues and Names. Each topic has one book that owns it.
+
+The Compendium distinguishes three kinds of statement: facts, written plainly; beliefs, always attributed to someone; and the unknown, declared as such.
+
+## Versions
+
+Each book carries the version of the canon in which it last changed, and its page lists that change; the full history is in the changelog at the end of the Compendium. Earlier versions stay on the [releases page](https://github.com/projectmarethar/projectmarethar.github.io/releases).
+
+## Author
+
+The Marethar is written by Roberto Bisceglie.

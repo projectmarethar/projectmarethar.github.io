@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - about.qmd
+    - license.qmd
+    - downloads.qmd
+    - books/**/*.qmd
+  resources:
+    - fonts/*.ttf
+
+# One sidebar for each book, written by scripts/build_pages.py
+metadata-files:
+  - _sidebars.yml
+
+website:
+  title: "The Marethar"
+  description: "A historical fantasy world around an inland sea. The Compendium and its companion books, free under CC BY-SA 4.0."
+  site-url: "https://projectmarethar.github.io"
+  repo-url: "https://github.com/projectmarethar/projectmarethar.github.io"
+  page-navigation: true
+  bread-crumbs: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    title: "The Marethar"
+    left:
+      - text: "The Books"
+        href: books/index.qmd
+      - text: "Downloads"
+        href: downloads.qmd
+      - text: "About"
+        href: about.qmd
+    right:
+      - icon: github
+        href: https://github.com/projectmarethar/projectmarethar.github.io
+        aria-label: GitHub
+  page-footer:
+    left: "The Marethar © Roberto Bisceglie. Released under [CC BY-SA 4.0](/license.html)."
+    right: "Built with [Quarto](https://quarto.org)"
+
+lang: en
+
+format:
+  html:
+    theme: [cosmo, assets/marethar.scss]
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    smooth-scroll: true
+    anchor-sections: true
+    include-in-header: assets/fonts.html

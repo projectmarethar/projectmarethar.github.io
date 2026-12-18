@@ -1,0 +1,149 @@
+name: Release and Publish
+
+# The books arrive in sources/ from the private repo (zeruhur/marethar, sync-to-public.yml).
+# On every push to main:
+#   1. each book whose sources changed gets a GitHub release (PDF, EPUB, ODT, Markdown),
+#      tagged <book>-v<version> from the version of its front matter;
+#   2. the website is rebuilt from sources/ and published on GitHub Pages.
+# It can also run by hand (Actions > Release and Publish > Run workflow): then it only
+# rebuilds the website.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: release-and-publish
+  cancel-in-progress: false
+
+env:
+  QUARTO_VERSION: 1.6.42
+
+jobs:
+  detect-changes:
+    runs-on: ubuntu-latest
+    outputs:
+      books: ${{ steps.filter.outputs.changes }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dorny/paths-filter@v3
+        id: filter
+        with:
+          filters: |
+            marethar_compendium:
+              - 'sources/marethar_compendium/**'
+            marethar_portolan:
+              - 'sources/marethar_portolan/**'
+            marethar_portraits:
+              - 'sources/marethar_portraits/**'
+            marethar_daybook:
+              - 'sources/marethar_daybook/**'
+            marethar_tongues:
+              - 'sources/marethar_tongues/**'
+
+  release:
+    needs: detect-changes
+    if: github.event_name == 'push' && needs.detect-changes.outputs.books != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        book: ${{ fromJSON(needs.detect-changes.outputs.books) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: ${{ env.QUARTO_VERSION }}
+
+      - name: Install fonts
+        run: |
+          mkdir -p ~/.fonts
+          cp fonts/*.ttf ~/.fonts/
+          fc-cache -f
+
+      - name: Read version and latest change
+        id: meta
+        working-directory: sources/${{ matrix.book }}
+        run: |
+          python3 - "${{ matrix.book }}.md" >> "$GITHUB_OUTPUT" <<'EOF'
+          import sys, yaml
+          text = open(sys.argv[1], encoding="utf-8").read()
+          fm = yaml.safe_load(text[4:text.index("\n---", 4)])
+          print(f"version={fm['version']}")
+          print(f"title={fm['title']}")
+          print(f"update={fm.get('latest_update', '')}")
+          print(f"date={fm.get('date', '')}")
+          EOF
+
+      - name: Render PDF, EPUB and ODT
+        working-directory: sources/${{ matrix.book }}
+        run: |
+          quarto render ${{ matrix.book }}.md --to typst
+          quarto render ${{ matrix.book }}.md --to epub
+          quarto render ${{ matrix.book }}.md --to odt
+
+      - name: Collect the files
+        run: |
+          V="${{ steps.meta.outputs.version }}"
+          B="${{ matrix.book }}"
+          mkdir -p release_files
+          cp "sources/$B/$B.md" "release_files/${B}_v${V}.md"
+          for ext in pdf epub odt; do mv "sources/$B/$B.$ext" "release_files/${B}_v${V}.$ext"; done
+
+      - name: Create the release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: release_files/*
+          tag_name: ${{ matrix.book }}-v${{ steps.meta.outputs.version }}
+          name: "${{ steps.meta.outputs.title }} v${{ steps.meta.outputs.version }}"
+          body: |
+            **${{ steps.meta.outputs.title }}**, version ${{ steps.meta.outputs.version }} (${{ steps.meta.outputs.date }}).
+
+            Latest change: ${{ steps.meta.outputs.update }}
+
+            Files: PDF, EPUB, ODT and the Markdown source. Released under CC BY-SA 4.0.
+          make_latest: ${{ matrix.book == 'marethar_compendium' }}
+
+  site:
+    needs: [detect-changes, release]
+    if: always() && needs.detect-changes.result == 'success' && needs.release.result != 'failure'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: ${{ env.QUARTO_VERSION }}
+
+      - name: Make the pages of the books
+        run: |
+          pip install pyyaml
+          python3 scripts/build_pages.py
+
+      - name: Render the site
+        run: quarto render
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: site
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

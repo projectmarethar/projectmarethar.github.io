@@ -1,0 +1,15 @@
+/.quarto/
+/_site/
+**/*.quarto_ipynb
+__pycache__/
+# Written by scripts/build_pages.py
+/_sidebars.yml
+/books/
+/downloads.qmd
+# Written by the release job
+/release_files/
+sources/**/*.pdf
+sources/**/*.epub
+sources/**/*.odt
+sources/**/*.typ
+sources/**/*_files/
