@@ -46,7 +46,7 @@ books:
     split: 1
     formats: [pdf, plates]
     assets: plates
-    blurb: "Six plates: the sea, the states, lands and waters, the cultures, the faiths, ports and routes."
+    blurb: "Thirteen plates: six of the whole sea (states, lands, cultures, faiths, routes) and seven regional sheets."
 
   - id: marethar_letters_from_fahya
     source: sources/marethar_letters_from_fahya/marethar_letters_from_fahya.md
