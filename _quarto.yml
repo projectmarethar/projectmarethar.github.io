@@ -10,6 +10,7 @@ project:
   resources:
     - fonts/*.ttf
     - assets/*.svg
+    - assets/*.webp
     - assets/share.png
 
 # One sidebar for each book, written by scripts/build_pages.py

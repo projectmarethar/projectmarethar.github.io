@@ -3,6 +3,13 @@ title: "About the Marethar"
 description: "Roberto Bisceglie on the world of the Marethar, its origins and the limits of what its books can tell us."
 ---
 
+```{=html}
+<figure class="banquet">
+<img src="assets/preiacoria.webp" srcset="assets/preiacoria-small.webp 720w, assets/preiacoria.webp 1536w" sizes="(max-width: 760px) 94vw, 704px" width="1536" height="1024" alt="A young man pauses with a bronze jug over an empty glass. A reclining woman and a senator watch him.">
+<figcaption>At the Consul’s Table · Preiacoria</figcaption>
+</figure>
+```
+
 At an Aurelian banquet, the host has to decide who will pour the wine. Get it wrong and an alliance may come apart. The [Daybook](books/daybook/01-the-cultures-at-home.qmd) preserves a saying about the dangers of an invitation.
 
 > At the consul’s table nobody is hungry, but everybody is afraid.
