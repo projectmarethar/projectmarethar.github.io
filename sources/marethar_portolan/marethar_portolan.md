@@ -1,9 +1,9 @@
 ---
 title: "The Portolan of the Marethar"
 subtitle: "Cities, places, ports and routes"
-version: 2.11.2
-date: 2026-12-18
-latest_update: "First public edition. The Compendium and the four companion books are published on projectmarethar.github.io, with releases in PDF, EPUB, ODT and Markdown."
+version: 2.12.0
+date: 2026-12-19
+latest_update: "T03: the Portolan names seventeen rivers and three lesser ranges, the names the Atlas needs (chapter 02, Rivers and Ranges)."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -124,6 +124,36 @@ lang: en
 | Valleys of the Winds | Valleys of Dajilia, where a discipline of dreams is taught |
 
 The Rhithian isles of the League include Kalymna, Thera Mikra, Skiathe, Melaina and Akte.
+
+## Rivers and Ranges
+
+The great rivers and the four great ranges (Orethia, the Western Mountains, the Rashian Mountains, the Karsuq Mountains) are described in the Compendium, chapter 01. Lengths are measured along the course.
+
+| River | Course |
+| ------------ | ------------------------------------- |
+| Dor | From the White Springs across Doria to its delta at Dor; about 2,400 km |
+| Nekhet | Doria; joins the Dor above Hesuar; about 1,800 km |
+| Meret | Doria; rises near Dercoill and joins the Dor near Hesuar; about 1,100 km |
+| Dubh | Tir Ardain; through Dungelach to the sea at Inbhir Dubh; about 1,650 km |
+| Glas | Tir Ardain; from the glaciers of Orethia to the north coast; about 240 km |
+| Liath | Tir Ardain, east; to the north coast on the border of the League; about 540 km |
+| Qadir | Rashia; from the uplands of Khaldun to the sea at Marsa Qadira; about 2,200 km |
+| Safra | Rashia; from Al-Qamar, joins the Qadir near Fahya; about 1,250 km |
+| Zarqa | Rashia; from Alak to the east coast in League waters; about 2,200 km |
+| Leukon | Rashia; through the Lysandrian lands to the north-east coast; about 780 km |
+| Hadra | Dajilia; to the sea at Nabad; about 1,850 km |
+| Karsu | From the Karsuq Mountains, across Hamania, into the Hadra in Dajilia; about 1,000 km |
+| Mira | Linia and Ashania; to the Occiduan Sea at Mirath; about 750 km |
+| Lutra | Linia; to the sea at Lutria; about 950 km |
+| Aufina | Linia; to the western shore of the Marethar, north of Lutria; about 650 km |
+| Tessa | Linia; to the western shore of the Marethar, north of the Aufina; about 400 km |
+| Velia | Rises in Premia and joins the Dor in southern Doria; about 1,250 km |
+
+| Range | Where |
+| ---------------- | -------------------------------------- |
+| Sharqi Mountains | East of Rashia and Dajilia, beyond their borders; the highest of the lands around the sea |
+| Serran Mountains | South-western Linia, towards the Occiduan Sea; snow lies on their summits all year |
+| Calvine Mountains | South-eastern Linia, facing Allasia across the strait |
 
 ## Strange Places
 
