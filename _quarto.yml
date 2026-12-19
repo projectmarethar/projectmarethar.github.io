@@ -6,6 +6,7 @@ project:
     - about.qmd
     - license.qmd
     - downloads.qmd
+    - fiction.qmd
     - books/**/*.qmd
   resources:
     - fonts/*.ttf
@@ -37,6 +38,8 @@ website:
     left:
       - text: "The Books"
         href: books/index.qmd
+      - text: "Fiction"
+        href: fiction.qmd
       - text: "Downloads"
         href: downloads.qmd
       - text: "About"

@@ -6,6 +6,7 @@ __pycache__/
 /_sidebars.yml
 /books/
 /downloads.qmd
+/fiction.qmd
 # Written by the release job
 /release_files/
 sources/**/*.pdf
