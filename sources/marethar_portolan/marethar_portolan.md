@@ -1,9 +1,9 @@
 ---
 title: "The Portolan of the Marethar"
 subtitle: "Cities, places, ports and routes"
-version: 2.12.1
+version: 2.13.0
 date: 2026-12-19
-latest_update: "Portolan: the Leukon runs to the north-east coast."
+latest_update: "Portolan: the Leukon runs through the Lysandrian north of Rashia (chapter 02)."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -130,7 +130,7 @@ The Rhithian isles of the League include Kalymna, Thera Mikra, Skiathe, Melaina 
 The great rivers and the four great ranges (Orethia, the Western Mountains, the Rashian Mountains, the Karsuq Mountains) are described in the Compendium, chapter 01. Lengths are measured along the course.
 
 | River | Course |
-| ------------ | ------------------------------------- |
+| ------------ | ------------------------------------------ |
 | Dor | From the White Springs across Doria to its delta at Dor; about 2,400 km |
 | Nekhet | Doria; joins the Dor above Hesuar; about 1,800 km |
 | Meret | Doria; rises near Dercoill and joins the Dor near Hesuar; about 1,100 km |
@@ -140,7 +140,7 @@ The great rivers and the four great ranges (Orethia, the Western Mountains, the 
 | Qadir | Rashia; from the uplands of Khaldun to the sea at Marsa Qadira; about 2,200 km |
 | Safra | Rashia; from Al-Qamar, joins the Qadir near Fahya; about 1,250 km |
 | Zarqa | Rashia; from Alak to the east coast in League waters; about 2,200 km |
-| Leukon | Rashia; to the north-east coast, west of the Rashian Mountains; about 780 km |
+| Leukon | Rashia; through the Lysandrian north of Rashia to the north coast, west of the Rashian Mountains; about 780 km |
 | Hadra | Dajilia; to the sea at Nabad; about 1,850 km |
 | Karsu | From the Karsuq Mountains, across Hamania, into the Hadra in Dajilia; about 1,000 km |
 | Mira | Linia and Ashania; to the Occiduan Sea at Mirath; about 750 km |

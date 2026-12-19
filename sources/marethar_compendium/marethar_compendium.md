@@ -1,9 +1,9 @@
 ---
 title: "The Marethar Compendium"
 subtitle: "How the world works"
-version: 2.12.1
+version: 2.13.0
 date: 2026-12-19
-latest_update: "Portolan: the Leukon runs to the north-east coast."
+latest_update: "C13: cultures cross borders. The table of chapter 03 gives the population of each culture by state."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -327,18 +327,18 @@ The Marethar lives through a long season without great wars and without true pea
 
 # 3. The Cultures
 
-Six cultures live in the Marethar. A culture is not a state: the Aurelians live in three nations, the Aridonians in four, the Thalassians in one city and in communities scattered along every coast. A culture is a language, a way of counting time, a table, a way of honouring the dead. States pass; cultures remain.
+Six cultures live in the Marethar. A culture is not a state: the Aurelians are the larger part of three nations and live in three more, the Aridonians rule in four, the Thalassians have one city and communities scattered along every coast. A culture is a language, a way of counting time, a table, a way of honouring the dead. States pass; cultures remain.
 
-| Culture | Nations | Population | Language |
-| ------------- | ----------------------- | -------------- | ------------ |
-| Aurelians | Linia, Premia, Ashania | c. 94 million | Aurelian |
-| Aridonians | Rashia, Meshdad, Dajilia, Hamania | c. 50 million | Aridonian |
-| Naharim | Doria | c. 45 million | Naharimic |
-| Lysandrians | Rhithian League | c. 27 million | Lysandric |
-| Orethians | Tir Ardain | c. 21 million | Orethian |
-| Thalassians | Allasia and coastal communities | c. 10 million | Thalassic |
+| Culture | Where (millions) | Population | Language |
+| ------------- | -------------------------------- | -------------- | ------------ |
+| Aurelians | Linia 69, Premia 14, Ashania 4, League 3, Allasia 3, Doria 1 | c. 94 million | Aurelian |
+| Aridonians | Rashia 31, Meshdad 5, Dajilia 4.5, League 4, Hamania 3, Allasia 1 | c. 49 million | Aridonian |
+| Naharim | Doria 41.5, Tir Ardain 2, League 2, Linia 0.7 | c. 46 million | Naharimic |
+| Lysandrians | League 16, Rashia 7, Tir Ardain 3.5 | c. 26 million | Lysandric |
+| Orethians | Tir Ardain 13.5, Doria 3, Linia 2.5, Premia 2 | c. 21 million | Orethian |
+| Thalassians | Allasia 4.5, League 2.5, Linia 2.5, Tir Ardain 2 | c. 11 million | Thalassic |
 
-The figures count people by culture, not by state. Allasia has about eight million inhabitants; the other two million Thalassians live in coastal communities inside the borders of the League, Linia and Dajilia, and are counted here among the Thalassians, not among the peoples of those states. Smaller minorities (Aridonian merchants at Lurocedina, Orethian exiles in Premia, slaves of every origin) do not change the totals.
+The figures count people by culture, not by state, and every state holds more than one people. Peoples meet along the borders: Orethians in the northern uplands of Doria and Naharim in the southern valleys of Tir Ardain; Lysandrians along the north coast, in Tir Ardain and in the north of Rashia; Aurelians on the southern mainland of Allasia. Allasia is Thalassian only in half; other Thalassians live in coastal communities of the League, Linia and Tir Ardain. Smaller minorities (Aridonian merchants at Lurocedina, Orethian exiles in Premia, slaves of every origin) do not change the totals.
 
 The table, dress, feasts and leisure of each culture, and the customs of daily life shared by all (travel, hospitality, birth, marriage, learning, medicine, prices), are in the Daybook. Languages, scripts and names are in Tongues and Names.
 
@@ -385,7 +385,7 @@ Aurelians burn their dead and keep the ashes in urns, in family tombs along the 
 
 The Aridonians descend from nomad tribes of the deserts and uplands of the east and south-east. Today they also live in great oasis cities, in ports and imperial capitals, but they keep a strong bond with the practices of their fathers: the cult of the ancestors, the honour of the clan, the rhythm of seasonal migrations. They are tough, proud, hospitable to the stranger who asks for hospitality and merciless to the stranger who betrays it.
 
-They live in four very different states: the Rashian Empire, a military and bureaucratic machine; the Republic of Meshdad, a city of merchants; the Principality of Dajilia, a federation of clans; the Grand Duchy of Hamania, a mosaic of satrapies. In all four the Sect of Shahin sets the calendar, the rites of passage and much of moral life.
+They are the larger part of four very different states, and live as minorities in the League and in Allasia: the Rashian Empire, a military and bureaucratic machine; the Republic of Meshdad, a city of merchants; the Principality of Dajilia, a federation of clans; the Grand Duchy of Hamania, a mosaic of satrapies. In all four the Sect of Shahin sets the calendar, the rites of passage and much of moral life.
 
 ### Society
 
@@ -605,8 +605,8 @@ Each nation's cities are described in the Portolan; its sovereigns and leading f
 
 ## Overview
 
-| Nation | Government | Sovereign | Capital | Culture | Population | Currency |
-| -------------------- | -------------------------- | ---------------------- | ------------- | ------------- | --------------- | ------------------ |
+| Nation | Government | Sovereign | Capital | Majority culture | Population | Currency |
+| -------------------- | -------------------------- | ---------------------- | ------------- | ---------------- | --------------- | ------------------ |
 | Empire of Linia | Empire; advisory senate | Emperor Valerian III | Marnorum | Aurelian | c. 75 million | Linian Sestertius |
 | Empire of Doria | River empire | Empress Amaret III | Dor | Naharim | c. 45 million | Dorian Drachma |
 | Rashian Empire | Military empire | Emperor Khalid IV | Fahya | Aridonian | c. 38 million | Rashian Dinar |
@@ -885,7 +885,7 @@ The doge, elected for life among the most influential houses, governs with a cou
 
 ### Society
 
-Allasia is layered like a ship. At the top the merchant houses, which own fleets, warehouses and seats on the council; beside them, with a seat of honour, the ancient priestly families. Then the lesser merchants, the captains, the corporations of craftsmen and sailors, respected and well paid. At the bottom the harbour workers and the slaves of the shipyards and galleys. The scattered Thalassian communities look on Allasia as their city and distrust its houses; Helesa, head of their guild, is their voice.
+Allasia is layered like a ship. At the top the merchant houses, which own fleets, warehouses and seats on the council; beside them, with a seat of honour, the ancient priestly families. Then the lesser merchants, the captains, the corporations of craftsmen and sailors, respected and well paid. At the bottom the harbour workers and the slaves of the shipyards and galleys. On the southern mainland the subjects of the Thalassocracy are mostly Aurelian peasants, with Aridonian traders in the eastern enclaves: half of those who obey the doge are not Thalassian. The scattered Thalassian communities look on Allasia as their city and distrust its houses; Helesa, head of their guild, is their voice.
 
 ### Land and Economy
 
@@ -1128,6 +1128,10 @@ Religions do not follow political borders. They run through the states like vein
 | Pulbium | Aurelians | Civic rites of every Aurelian city | Pulbium the Ancient |
 | Buffalo of Victory | Thalassian warrior clans | Tens of thousands | Adrarad the creator, in his sacred animal |
 | Cult of the Fixed Shadow | Uncertain | Small, growing | The primordial event |
+
+## Where the Faiths Live
+
+Faiths follow peoples, not borders. Each culture has its great faith: the Gods of Ralertis for the Aurelians, the Cult of Dor for the Naharim, the Sect of Shahin for the Aridonians, Thalassos for the Lysandrians, Sinnsiara for the Orethians, the Spirits of Tylissara for the Thalassians. Beside them live the regional cults. The Aridonians of the deserts, in the Qadmath and the Suleiman, follow Golat. The Aurelians of the countryside, in all of Ashania and in the fields and forests of Premia and western Linia, follow the druids of Dimilalica, while their cities keep the gods of Ralertis and the civic rites of Pulbium. In the high valleys of Orethia the clans honour Dánach above Sinnsiara. Along the upper Dor and its springs the Naharim pray to Naiad before the river. Karathyna has altars in every great port, Nautilos in the harbours of the League; the Buffalo of Victory lives in the Thalassian warrior clans.
 
 ## Clergy and Holy Places
 
@@ -1839,6 +1843,12 @@ This work is released under the Creative Commons Attribution-ShareAlike 4.0 Inte
 ## Changelog
 
 The Compendium uses semantic versioning. A change that is not backward compatible (a renamed place, a moved date, a changed number that other texts rely on) raises the major version and gets a row in `REMAPPING.md`.
+
+### 2.13.0 (19 December 2026)
+
+- C13: cultures cross borders. The table of chapter 03 gives the population of each culture by state; every state holds more than one people; the table of chapter 04 names the majority culture. Rashia has a Lysandrian north; Allasia is Thalassian only in half.
+- C14: faiths follow cultures, not states; chapter 05 tells where the regional cults live. The map data follow both.
+- Portolan: the Leukon runs through the Lysandrian north of Rashia (chapter 02).
 
 ### 2.12.1 (19 December 2026)
 
