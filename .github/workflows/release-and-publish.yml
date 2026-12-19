@@ -47,6 +47,8 @@ jobs:
               - 'sources/marethar_daybook/**'
             marethar_tongues:
               - 'sources/marethar_tongues/**'
+            marethar_atlas:
+              - 'sources/marethar_atlas/**'
 
   release:
     needs: detect-changes
@@ -84,7 +86,10 @@ jobs:
           print(f"date={fm.get('date', '')}")
           EOF
 
+      # A book that arrives with its own PDF (the Atlas) is not rendered: its release holds that
+      # PDF and its plate images.
       - name: Render PDF, EPUB and ODT
+        if: hashFiles(format('sources/{0}/{0}.pdf', matrix.book)) == ''
         working-directory: sources/${{ matrix.book }}
         run: |
           quarto render ${{ matrix.book }}.md --to typst
@@ -96,8 +101,13 @@ jobs:
           V="${{ steps.meta.outputs.version }}"
           B="${{ matrix.book }}"
           mkdir -p release_files
-          cp "sources/$B/$B.md" "release_files/${B}_v${V}.md"
-          for ext in pdf epub odt; do mv "sources/$B/$B.$ext" "release_files/${B}_v${V}.$ext"; done
+          if [ -d "sources/$B/plates" ]; then
+            cp "sources/$B/$B.pdf" "release_files/${B}_v${V}.pdf"
+            (cd "sources/$B" && zip -q -r "$GITHUB_WORKSPACE/release_files/${B}_v${V}_plates.zip" plates)
+          else
+            cp "sources/$B/$B.md" "release_files/${B}_v${V}.md"
+            for ext in pdf epub odt; do mv "sources/$B/$B.$ext" "release_files/${B}_v${V}.$ext"; done
+          fi
 
       - name: Create the release
         uses: softprops/action-gh-release@v2
@@ -110,7 +120,7 @@ jobs:
 
             Latest change: ${{ steps.meta.outputs.update }}
 
-            Files: PDF, EPUB, ODT and the Markdown source. Released under CC BY-SA 4.0.
+            Released under CC BY-SA 4.0.
           make_latest: ${{ matrix.book == 'marethar_compendium' }}
 
   site:

@@ -5,6 +5,8 @@
 # slug     the folder of the book on the site (books/<slug>/)
 # split    1: one page for each level-1 heading (a chapter)
 # blurb    one line for the book list
+# formats  the files of the release (default: pdf, epub, odt, md)
+# assets   a folder beside the source to copy next to the pages (images)
 
 books:
   - id: marethar_compendium
@@ -36,3 +38,11 @@ books:
     slug: tongues
     split: 1
     blurb: "Languages and scripts, names by culture, titles and forms of address."
+
+  - id: marethar_atlas
+    source: sources/marethar_atlas/marethar_atlas.md
+    slug: atlas
+    split: 1
+    formats: [pdf, plates]
+    assets: plates
+    blurb: "Six plates: the sea, the states, lands and waters, the cultures, the faiths, ports and routes."

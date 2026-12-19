@@ -24,7 +24,7 @@ The books leave that question open. Throughout the five volumes, the distinction
 
 ## Reading and reuse
 
-[Read the five books](books/index.qmd) or [download them](downloads.qmd) in PDF, EPUB, ODT or Markdown. The text is available under [CC BY-SA 4.0](license.qmd).
+[Read the five books and the Atlas](books/index.qmd) or [download them](downloads.qmd) in PDF, EPUB, ODT or Markdown. The text is available under [CC BY-SA 4.0](license.qmd).
 
 ## Versions
 

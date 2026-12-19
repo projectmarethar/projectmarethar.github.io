@@ -9,6 +9,7 @@ __pycache__/
 # Written by the release job
 /release_files/
 sources/**/*.pdf
+!sources/marethar_atlas/marethar_atlas.pdf
 sources/**/*.epub
 sources/**/*.odt
 sources/*/marethar_*.typ

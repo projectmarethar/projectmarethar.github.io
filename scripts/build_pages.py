@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = "projectmarethar/projectmarethar.github.io"
 RELEASES = f"https://github.com/{REPO}/releases"
 FORMATS = [("pdf", "PDF"), ("epub", "EPUB"), ("odt", "ODT"), ("md", "Markdown")]
+EXTRA = {"plates": ("_plates.zip", "Plates (JPG)")}
 
 HEADING = re.compile(r"^(#{1,6})\s+(.*?)\s*(\{[^}]*\})?\s*#*\s*$")
 FENCE = re.compile(r"^(```|~~~)")
@@ -189,37 +190,23 @@ def update_of(meta):
     return meta.get("latest_update") or meta.get("last_update") or ""
 
 
-def files_of(pub_id, version):
+def files_of(pub_id, version, formats=None):
     tag = f"{pub_id}-v{version}"
-    return [(label, f"{RELEASES}/download/{tag}/{pub_id}_v{version}.{ext}") for ext, label in FORMATS]
+    out = []
+    for ext in formats or [e for e, _ in FORMATS]:
+        if ext in EXTRA:
+            suffix, label = EXTRA[ext]
+            out.append((label, f"{RELEASES}/download/{tag}/{pub_id}_v{version}{suffix}"))
+        else:
+            label = dict(FORMATS)[ext]
+            out.append((label, f"{RELEASES}/download/{tag}/{pub_id}_v{version}.{ext}"))
+    return out
 
 
-def download_row(pub_id, version):
+def download_row(pub_id, version, formats=None):
     if not version:
         return f"[Releases]({RELEASES})"
-    return " · ".join(f"[{label}]({url})" for label, url in files_of(pub_id, version))
-
-
-# ---------------------------------------------------------------- downloads
-
-def version_of(meta):
-    v = meta.get("version")
-    return str(v).strip() if v is not None else None
-
-
-def update_of(meta):
-    return meta.get("latest_update") or ""
-
-
-def files_of(pub_id, version):
-    tag = f"{pub_id}-v{version}"
-    return [(label, f"{RELEASES}/download/{tag}/{pub_id}_v{version}.{ext}") for ext, label in FORMATS]
-
-
-def download_row(pub_id, version):
-    if not version:
-        return f"[Releases]({RELEASES})"
-    return " · ".join(f"[{label}]({url})" for label, url in files_of(pub_id, version))
+    return " · ".join(f"[{label}]({url})" for label, url in files_of(pub_id, version, formats))
 
 
 # ---------------------------------------------------------------- writing
@@ -272,13 +259,15 @@ def build_book(book):
     parts = [frontispiece(title, subtitle, version, meta.get("date"))]
     if update_of(meta):
         parts.append(f"::: {{.latest-change}}\nLatest change: {plain(str(update_of(meta)))}\n:::\n")
-    parts.append(f"::: {{.book-downloads}}\nDownload the whole book: {download_row(book['id'], version)}\n:::\n")
+    parts.append(f"::: {{.book-downloads}}\nDownload the whole book: {download_row(book['id'], version, book.get('formats'))}\n:::\n")
     if intro:
         parts.append(relink(intro, "index.qmd", where, titles) + "\n")
     if pages:
         parts.append("## Contents\n")
         parts += [f"- [{page['title']}]({page['file']})" for page in pages]
     write(out / "index.qmd", "\n".join(parts))
+    if book.get("assets") and (src.parent / book["assets"]).is_dir():
+        shutil.copytree(src.parent / book["assets"], out / book["assets"])
 
     sidebar = {"id": book["slug"], "title": title, "style": "docked", "contents": contents}
     return {"book": book, "meta": meta, "title": title, "version": version, "href": href, "sidebar": sidebar}
@@ -299,12 +288,12 @@ def build_downloads(built):
     lines = [
         "---", "title: Downloads",
         "description: The books of the Marethar as PDF, EPUB, ODT and Markdown.", "---", "",
-        f"Every book comes as PDF, EPUB, ODT and Markdown. All past versions are on the [releases page]({RELEASES}).",
+        f"Every book comes as PDF, EPUB, ODT and Markdown; the Atlas as a PDF and its plates as images. All past versions are on the [releases page]({RELEASES}).",
         "", "| Book | Version | Updated | Files |", "|---|---|---|---|",
     ]
     for b in built:
         lines.append(f"| [{b['title']}](books/{b['book']['slug']}/index.qmd) | {b['version'] or ''} | "
-                     f"{b['meta'].get('date', '')} | {download_row(b['book']['id'], b['version'])} |")
+                     f"{b['meta'].get('date', '')} | {download_row(b['book']['id'], b['version'], b['book'].get('formats'))} |")
     write(ROOT / "downloads.qmd", "\n".join(lines))
 
 
