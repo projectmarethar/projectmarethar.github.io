@@ -1,9 +1,9 @@
 ---
 title: "The Portolan of the Marethar"
 subtitle: "Cities, places, ports and routes"
-version: 2.13.0
+version: 2.13.3
 date: 2026-12-19
-latest_update: "Portolan: the Leukon runs through the Lysandrian north of Rashia (chapter 02)."
+latest_update: "Portolan: Darhan lies about 170 km south-west of Busgalerey, on the road to Meshdad (chapter 01)."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -100,7 +100,7 @@ lang: en
 
 **Karsuq.** Quarry and house, a city dug downwards into the mountains. The clans live lower as they lose prestige; the most powerful live at the top, in the light. Black copper comes out of its mines.
 
-**Darhan.** A city without walls. Whoever crosses it knows that every tent has eyes and every fire a memory to burn or to protect.
+**Darhan.** A city without walls, on the grasslands about 170 km south-west of Busgalerey, where the road to Meshdad leaves Hamania. Whoever crosses it knows that every tent has eyes and every fire a memory to burn or to protect.
 
 # 2. Places
 
