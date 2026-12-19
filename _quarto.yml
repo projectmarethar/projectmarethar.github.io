@@ -63,7 +63,7 @@ lang: en
 format:
   html:
     theme:
-      light: [cosmo, assets/marethar.scss]
+      light: [cosmo, assets/marethar.scss, assets/day.scss]
       dark: [cosmo, assets/marethar.scss, assets/night.scss]
     css: assets/portolan.css
     toc: true

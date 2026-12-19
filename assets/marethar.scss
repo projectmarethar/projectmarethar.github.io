@@ -1,38 +1,13 @@
 /*-- scss:defaults --*/
 
-// The trade dress of the books (typst-template.typ of the sources): warm paper, dark ink,
-// sea-blue titles in Cinzel, EB Garamond for the text, tables with light bands, thin rules.
-$paper: #f7f3ec;
-$ink: #2b2621;
-$sea: #1f4e5f;
-$rule: #b9ad98;
-$band: #f1ece3;
-
-$body-bg: $paper;
-$body-color: $ink;
-$primary: $sea;
-$link-color: #8a3b24;
-$link-hover-color: $sea;
-
+// Shared typography and layout. Each theme supplies its own palette.
 $font-family-base: "EB Garamond", Garamond, Georgia, serif;
 $font-family-sans-serif: "EB Garamond", Garamond, Georgia, serif;
 $headings-font-family: "Cinzel", Georgia, serif;
 $headings-font-weight: 400;
-$headings-color: $sea;
 $font-size-base: 1.15rem;
 $line-height-base: 1.65;
-
-$navbar-bg: $paper;
-$navbar-fg: $sea;
-$navbar-hl: #8a3b24;
-$footer-bg: $sea;
-$footer-fg: $paper;
-$sidebar-bg: $paper;
-$sidebar-fg: $ink;
-$sidebar-hl: #8a3b24;
-$border-color: #ddd4c5;
 $table-border-color: transparent;
-$hr-border-color: $rule;
 
 /*-- scss:rules --*/
 
