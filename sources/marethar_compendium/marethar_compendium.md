@@ -1,7 +1,7 @@
 ---
 title: "The Marethar Compendium"
 subtitle: "How the world works"
-version: 2.13.0
+version: 2.13.1
 date: 2026-12-19
 latest_update: "C13: cultures cross borders. The table of chapter 03 gives the population of each culture by state."
 author: Roberto Bisceglie
@@ -1843,6 +1843,10 @@ This work is released under the Creative Commons Attribution-ShareAlike 4.0 Inte
 ## Changelog
 
 The Compendium uses semantic versioning. A change that is not backward compatible (a renamed place, a moved date, a changed number that other texts rely on) raises the major version and gets a row in `REMAPPING.md`.
+
+### 2.13.1 (19 December 2026)
+
+- The Marethar Atlas, first edition: six plates (the sea, the states, lands and waters, cultures, faiths, ports and routes), drawn from the map data by tools/build_atlas.py. The Atlas adds no canon.
 
 ### 2.13.0 (19 December 2026)
 
