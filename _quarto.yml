@@ -9,6 +9,8 @@ project:
     - books/**/*.qmd
   resources:
     - fonts/*.ttf
+    - assets/*.svg
+    - assets/share.png
 
 # One sidebar for each book, written by scripts/build_pages.py
 metadata-files:
@@ -19,6 +21,11 @@ website:
   description: "A historical fantasy world around an inland sea. The Compendium and its companion books, free under CC BY-SA 4.0."
   site-url: "https://projectmarethar.github.io"
   repo-url: "https://github.com/projectmarethar/projectmarethar.github.io"
+  open-graph:
+    image: assets/share.png
+  twitter-card:
+    card-style: summary_large_image
+    image: assets/share.png
   page-navigation: true
   bread-crumbs: true
   search:
@@ -45,7 +52,10 @@ lang: en
 
 format:
   html:
-    theme: [cosmo, assets/marethar.scss]
+    theme:
+      light: [cosmo, assets/marethar.scss]
+      dark: [cosmo, assets/marethar.scss, assets/night.scss]
+    css: assets/portolan.css
     toc: true
     toc-depth: 3
     toc-title: "On this page"

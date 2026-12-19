@@ -1,26 +1,36 @@
 ---
-title: "The Marethar"
-subtitle: "A historical fantasy world around an inland sea"
+title: The Marethar
+description: "An inland sea, eleven states and a treaty dated twenty years too early. Explore a world of historical fantasy in five free books."
 title-block-style: none
+page-layout: full
 toc: false
 ---
 
-::: {.frontispiece}
-[The Marethar]{.fp-title}
-
-[A historical fantasy world around an inland sea]{.fp-subtitle}
-:::
-
-The Marethar is an inland sea four times the size of the Mediterranean, ringed by six cultures and eleven states at the technological level of the mid-sixteenth century. No power rules it: empires, merchant republics, clan kingdoms and a league of seafaring cities fight with sieges, blockades, credit and forged dates.
-
-Magic is real, rare and costly. The gods never show themselves. The supernatural, when it appears, often touches the memory of the dead.
-
-## Where to Start
-
-- [The Marethar Compendium](books/compendium/index.qmd): how the world works. The sea and the lands, time, cultures, nations, faiths, magic, economy and the great organizations.
-- [The Portolan](books/portolan/index.qmd): cities, places, ports, routes and travel times.
-- [Portraits](books/portraits/index.qmd): sovereigns and notable figures.
-- [The Daybook](books/daybook/index.qmd): what people eat and wear, how they celebrate, travel, marry and pay.
-- [Tongues and Names](books/tongues/index.qmd): languages, scripts, names and titles.
-
-Every book can be read here, page by page, or [downloaded](downloads.qmd) as PDF, EPUB, ODT and Markdown.
+```{=html}
+<div class="mare">
+<div class="eclipse">
+<div class="proem">
+<div class="rubric">A world of historical fantasy</div>
+<h1>The Marethar</h1>
+<p>Premia and Ashania signed the Treaty of the Two Truths “in the year of the eclipse.”</p>
+<p>In the archives of Premia, the treaty is twenty years older than the eclipse.</p>
+<a class="read" href="books/compendium/03-time.html#history">What difference can twenty years make? &nbsp; →</a>
+</div>
+<img alt="" src="assets/eclipse.svg" width="480" height="480">
+</div>
+<div class="folio">
+<h2>An inland sea, eleven states</h2>
+<p>Doria controls the grain. The Rhithian League controls the charts. Allasia and Meshdad control credit. Four times the size of the Mediterranean, the Marethar has yet to find a master.</p>
+<p>Along its shores, printers work in secret and engineers build bastions against cannon fire. In a few places the woods remember the dead. Sometimes a funeral oar speaks.</p>
+<div class="rubric">Five books &nbsp; / &nbsp; Five ways in</div>
+<div class="register">
+<a href="books/compendium/index.html"><small>I</small><span>The Compendium</span><em>Who can prove the date of the eclipse?</em></a>
+<a href="books/portraits/01-sovereigns.html#julia-verus-first-consul-of-premia"><small>II</small><span>Portraits</span><em>Does Julia Verus, first consul of Premia, know?</em></a>
+<a href="books/portolan/01-cities.html#republic-of-premia"><small>III</small><span>The Portolan</span><em>Walk the porticoes of Preiacoria, the consul’s city.</em></a>
+<a href="books/daybook/01-the-cultures-at-home.html"><small>IV</small><span>The Daybook</span><em>At the consul’s table, who pours the wine?</em></a>
+<a href="books/tongues/01-languages-and-scripts.html"><small>V</small><span>Tongues and Names</span><em>Why distrust a stranger who speaks the trade tongue too well?</em></a>
+</div>
+<p class="editions"><a href="books/index.html">Browse all five books</a> &nbsp; · &nbsp; <a href="downloads.html">Download free editions</a><br>PDF &nbsp; EPUB &nbsp; ODT &nbsp; Markdown</p>
+</div>
+</div>
+```
