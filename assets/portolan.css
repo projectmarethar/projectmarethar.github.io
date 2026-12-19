@@ -44,3 +44,53 @@ main.content .mare .editions{margin:2.5rem auto;text-align:center;font-size:1.1r
 .register a:after{grid-column:3;grid-row:1}
 main.content p,main.content li{text-align:left}
 }
+
+/* The Marethar seal */
+.navbar .navbar-brand img.navbar-logo {
+  width: 2.6rem;
+  height: 2.6rem;
+  max-height: none;
+  border-radius: 50%;
+  mix-blend-mode: multiply;
+}
+.quarto-dark .navbar .navbar-brand img.navbar-logo {
+  filter: invert(1);
+  mix-blend-mode: screen;
+}
+@media (max-width: 420px) {
+  .navbar .navbar-brand img.navbar-logo { width: 1.9rem; height: 1.9rem }
+  .navbar .navbar-title { font-size: .95rem }
+}
+
+/* Gallery */
+main.content:has(.mg) { width: 100%; max-width: 76rem; margin-inline: auto }
+.mg { --line: #b9ad98; --title: #164852 }
+.quarto-dark .mg { --line: #516365; --title: #abd8d3 }
+.mg nav { line-height: 2 }
+.mg section { margin-block: 2.75rem; scroll-margin-top: 6rem }
+.mg h2 { border-bottom: 1px solid var(--line); padding-bottom: .6rem }
+.mg-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2rem 1.4rem; margin-top: 1.3rem }
+.mg figure { margin: 0; display: flex; flex-direction: column }
+.mg .mg-open { display: block; cursor: zoom-in; overflow: hidden }
+.mg .mg-open img { display: block; width: 100%; aspect-ratio: 3/2; object-fit: cover; object-position: 70% center }
+.mg .mg-open:is(:hover,:focus-visible) { outline: 2px solid currentColor; outline-offset: 3px }
+.mg figcaption { flex: 1; display: flex; flex-direction: column; color: inherit; margin: 0; padding: 0; text-align: left; font-size: 1.08rem; line-height: 1.42 }
+.mg h3 { font: 400 1.22rem/1.3 Cinzel,Georgia,serif; color: var(--title); margin: 1rem 0 .45rem }
+main.content .mg p { text-align: left; hyphens: none; margin: 0 0 .75rem }
+.mg figcaption > a { margin-top: auto; font-size: .98rem; align-self: flex-start }
+.mg dialog {
+  background: #0b2228; color: #fff3dd; width: min(96vw, 90rem);
+  max-width: 96vw; max-height: 96dvh; border: 1px solid #977749;
+  padding: 0; margin: auto; overscroll-behavior: contain;
+}
+.mg dialog::backdrop { background: rgb(3 14 18 / .9) }
+body:has(.mg dialog[open]) { overflow: hidden }
+.mg-tools { display: flex; align-items: center; padding: .3rem; position: sticky; top: 0; background: #0b2228 }
+.mg-tools span { flex: 1; text-align: center; font: 400 clamp(.85rem,2vw,1.26rem)/1.3 Cinzel,Georgia,serif }
+.mg-tools button { background: transparent; color: #ffda9f; border: 0; font-size: 1.6rem; width: 46px; height: 46px; line-height: 1; cursor: pointer }
+.mg-tools button:is(:hover,:focus-visible) { background: #28525b }
+.mg-full img { width: 100%; height: auto; max-height: 68vh; max-height: 68dvh; object-fit: contain; display:block; cursor: zoom-in }
+.mg-caption { max-width: 48rem; padding: 1rem; margin: auto; font-size: 1.1rem; line-height: 1.35 }
+.mg-caption a { color: #ffda9f }
+@media (max-width: 960px) { .mg-grid { grid-template-columns: repeat(2,minmax(0,1fr)) } }
+@media (max-width: 640px) { .mg-grid { grid-template-columns: 1fr } }

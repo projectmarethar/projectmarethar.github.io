@@ -40,7 +40,7 @@ toc: false
 <a href="books/tongues/01-languages-and-scripts.html"><small>V</small><span>Tongues and Names</span><em>Why distrust a stranger who speaks the trade tongue too well?</em></a>
 <a href="books/atlas/index.html"><small>VI</small><span>The Atlas</span><em>Where does the Qadmath begin, and who says so?</em></a>
 </div>
-<p class="editions"><a href="about.html">About the Marethar</a> &nbsp; · &nbsp; <a href="books/index.html">Browse all six books</a> &nbsp; · &nbsp; <a href="downloads.html">Download free editions</a><br>PDF &nbsp; EPUB &nbsp; ODT &nbsp; Markdown</p>
+<p class="editions"><a href="gallery.html">Explore the Gallery</a> &nbsp; · &nbsp; <a href="about.html">About the Marethar</a> &nbsp; · &nbsp; <a href="books/index.html">Browse all six books</a> &nbsp; · &nbsp; <a href="downloads.html">Download free editions</a><br>PDF &nbsp; EPUB &nbsp; ODT &nbsp; Markdown</p>
 </div>
 </div>
 ```

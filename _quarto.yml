@@ -7,6 +7,7 @@ project:
     - license.qmd
     - downloads.qmd
     - fiction.qmd
+    - gallery.qmd
     - books/**/*.qmd
   resources:
     - fonts/*.ttf
@@ -33,13 +34,18 @@ website:
   search:
     location: navbar
     type: overlay
+  favicon: assets/logo.webp
   navbar:
+    logo: assets/logo.webp
+    logo-alt: "A sailboat riding a wave"
     title: "The Marethar"
     left:
       - text: "The Books"
         href: books/index.qmd
       - text: "Fiction"
         href: fiction.qmd
+      - text: "Gallery"
+        href: gallery.qmd
       - text: "Downloads"
         href: downloads.qmd
       - text: "About"

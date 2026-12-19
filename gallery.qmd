@@ -1,0 +1,143 @@
+---
+title: Gallery
+description: "Nine scenes from the shores of the Marethar, from the auctions of Lysandria to a vigil under two moons."
+page-layout: full
+toc: false
+lightbox: false
+---
+
+```{=html}
+<div class="mg">
+<p class="mg-intro">Nine scenes from the shores of the Marethar. Select a painting to see it in detail.</p>
+<nav aria-label="Gallery sections">
+<a href="#quays">Along the Quays</a> · <a href="#power">The Exercise of Power</a> · <a href="#memory">What Remains</a>
+</nav>
+<section id="quays"><h2>Along the Quays</h2><div class="mg-grid">
+<figure>
+<a class="mg-open" href="assets/lysandria.webp" aria-label="Enlarge The Harbour of Lysandria">
+<img src="assets/lysandria-small.webp" alt="Three ships enter the harbour. In the foreground three people lean over fishing nets." loading="eager" decoding="async">
+</a>
+<figcaption><h3>01 · The Harbour of Lysandria</h3>
+<p>You can hear the auctioneer from the far end of the quay. To hear the bids you have to get this close.</p>
+<a href="books/atlas/01-the-plates.html#plate-6.-ports-and-routes">Atlas · Ports and Routes →</a></figcaption>
+</figure>
+<figure>
+<a class="mg-open" href="assets/grain.webp" aria-label="Enlarge The Grain Quay at Dor">
+<img src="assets/grain-small.webp" alt="A porter carries a sack from a river barge past a woman keeping count." loading="eager" decoding="async">
+</a>
+<figcaption><h3>02 · The Grain Quay at Dor</h3>
+<p>A sack leaves the barge on a man’s shoulders. By the time he reaches the granary, it has become a mark on a stick.</p>
+<a href="books/atlas/01-the-plates.html#plate-8.-doria">Atlas · Doria →</a></figcaption>
+</figure>
+<figure>
+<a class="mg-open" href="assets/charts.webp" aria-label="Enlarge Two Charts of Lurocedina">
+<img src="assets/charts-small.webp" alt="A League cartographer compares two charts with brass dividers." loading="eager" decoding="async">
+</a>
+<figcaption><h3>03 · Two Charts of Lurocedina</h3>
+<p>The same inlet, twice. She has set her dividers to the width of its mouth on the first chart. On the second, will the points touch both shores?</p>
+<a href="books/atlas/01-the-plates.html#plate-12.-the-league-and-rashia">Atlas · The League and Rashia →</a></figcaption>
+</figure>
+</div></section>
+<section id="power"><h2>The Exercise of Power</h2><div class="mg-grid">
+<figure>
+<a class="mg-open" href="assets/preiacoria.webp" aria-label="Enlarge At the Consul’s Table">
+<img src="assets/preiacoria-small.webp" alt="A young man holds a bronze jug over a glass as a reclining woman and a senator watch." loading="lazy" decoding="async">
+</a>
+<figcaption><h3>04 · At the Consul’s Table</h3>
+<p>In Preiacoria an invitation settles very little. Who sits beside you? Who pours your wine? The young man has yet to spill a drop.</p>
+<a href="books/daybook/01-the-cultures-at-home.html#aurelians">Daybook · Aurelians →</a></figcaption>
+</figure>
+<figure>
+<a class="mg-open" href="assets/senate.webp" aria-label="Enlarge The Vote">
+<img src="assets/senate-small.webp" alt="Senators raise their hands in a sunlit chamber while one keeps his hands folded." loading="lazy" decoding="async">
+</a>
+<figcaption><h3>05 · The Vote</h3>
+<p>The white stripe on the cloak marks a senator of Premia. Look for the one who keeps his hands together while his neighbours vote.</p>
+<a href="books/atlas/01-the-plates.html#plate-9.-premia-ashania-and-the-occiduan-sea">Atlas · Premia and Ashania →</a></figcaption>
+</figure>
+<figure>
+<a class="mg-open" href="assets/press.webp" aria-label="Enlarge The Hidden Press">
+<img src="assets/press-small.webp" alt="A printer lifts a fresh sheet while a woman holding an ink ball turns towards the door." loading="lazy" decoding="async">
+</a>
+<figcaption><h3>06 · The Hidden Press</h3>
+<p>In the back streets of Lysandria, a press can go unheard when the shipyards are busy. She has heard something else.</p>
+<a href="books/portolan/01-cities.html#rhithian-league">Portolan · Rhithian League →</a></figcaption>
+</figure>
+</div></section>
+<section id="memory"><h2>What Remains</h2><div class="mg-grid">
+<figure>
+<a class="mg-open" href="assets/siege.webp" aria-label="Enlarge Inside the Walls">
+<img src="assets/siege-small.webp" alt="A baker passes bread to a mother carrying a sleeping child as soldiers climb towards a bastion." loading="lazy" decoding="async">
+</a>
+<figcaption><h3>07 · Inside the Walls</h3>
+<p>Years after the siege, the baker still remembers the child who slept through the guns and woke at the smell of bread.</p>
+<a href="books/compendium/08-technology-and-economy.html#arms-and-war">Compendium · Arms and War →</a></figcaption>
+</figure>
+<figure>
+<a class="mg-open" href="assets/eclipse.webp" aria-label="Enlarge The Year of the Eclipse">
+<img src="assets/eclipse-small.webp" alt="An astronomer traces a lunar diagram by lamplight beside a brass armillary sphere." loading="lazy" decoding="async">
+</a>
+<figcaption><h3>08 · The Year of the Eclipse</h3>
+<p>Premia’s claim to Ashania rests on a date. The treaty says “in the year of the eclipse.” The date in the archives is twenty years too early.</p>
+<a href="books/compendium/03-time.html#history">Compendium · History →</a></figcaption>
+</figure>
+<figure>
+<a class="mg-open" href="assets/oar.webp" aria-label="Enlarge The Funeral Oar">
+<img src="assets/oar-small.webp" alt="A priestess lowers an oar into the sea among mourners under two full moons." loading="lazy" decoding="async">
+</a>
+<figcaption><h3>09 · The Funeral Oar</h3>
+<p>The oar bears the dead sailor’s name, his ship and the debts he left behind. On nights when both moons are full, the Thalassians carry their dead to the sea.</p>
+<a href="books/compendium/06-the-faiths.html#thalassos-tylissara-and-nautilos">Compendium · Tylissara →</a></figcaption>
+</figure>
+</div></section>
+<dialog aria-labelledby="painting-title">
+<div class="mg-tools">
+<button type="button" data-prev aria-label="Previous painting">←</button>
+<span id="painting-title" aria-live="polite"></span>
+<button type="button" data-next aria-label="Next painting">→</button>
+<button type="button" data-close autofocus aria-label="Close viewer">×</button>
+</div>
+<a class="mg-full" target="_blank" rel="noopener" aria-label="Open full resolution in a new tab"><img alt=""></a>
+<div class="mg-caption"></div>
+</dialog>
+</div>
+<script>
+(() => {
+  const gallery = document.querySelector('.mg');
+  const dialog = gallery.querySelector('dialog');
+  if (!dialog || !dialog.showModal) return;
+  const links = Array.from(gallery.querySelectorAll('.mg-open'));
+  const full = dialog.querySelector('.mg-full');
+  const image = full.querySelector('img');
+  let current = 0;
+  function show(index) {
+    current = (index + links.length) % links.length;
+    const link = links[current];
+    const caption = link.nextElementSibling;
+    full.href = image.src = link.href;
+    image.alt = link.querySelector('img').alt;
+    dialog.querySelector('#painting-title').textContent = caption.querySelector('h3').textContent;
+    dialog.querySelector('.mg-caption').replaceChildren(
+      caption.querySelector('p').cloneNode(true), caption.querySelector('a').cloneNode(true)
+    );
+    dialog.scrollTop = 0;
+  }
+  links.forEach((link, index) => link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    show(index);
+    dialog.showModal();
+  }));
+  dialog.querySelector('[data-prev]').onclick = () => show(current - 1);
+  dialog.querySelector('[data-next]').onclick = () => show(current + 1);
+  dialog.querySelector('[data-close]').onclick = () => dialog.close();
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') show(current - 1);
+    if (event.key === 'ArrowRight') show(current + 1);
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+})();
+</script>
+```
