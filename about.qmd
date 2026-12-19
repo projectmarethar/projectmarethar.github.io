@@ -1,19 +1,32 @@
 ---
-title: "About"
+title: "About the Marethar"
+description: "Roberto Bisceglie on the world of the Marethar, its origins and the limits of what its books can tell us."
 ---
 
-The Marethar is a world in the tradition of historical fantasy: a sea that weighs like the Mediterranean of the sixteenth century, with its own peoples, faiths and quarrels. It began as a setting for tabletop role-playing games. Today it is a world for prose fiction, and these books are its canon.
+```{=html}
+<figure class="banquet">
+<img src="assets/preiacoria.webp" srcset="assets/preiacoria-small.webp 720w, assets/preiacoria.webp 1536w" sizes="(max-width: 760px) 94vw, 704px" width="1536" height="1024" alt="A young man pauses with a bronze jug over an empty glass. A reclining woman and a senator watch him.">
+<figcaption>At the Consul’s Table · Preiacoria</figcaption>
+</figure>
+```
 
-## The Books
+At an Aurelian banquet, the host has to decide who will pour the wine. Get it wrong and an alliance may come apart. The [Daybook](books/daybook/01-the-cultures-at-home.qmd) preserves a saying about the dangers of an invitation.
 
-The Compendium says how the world works. The companion books hold what is too detailed for it: places in the Portolan, people in the Portraits, daily life in the Daybook, languages and names in Tongues and Names. Each topic has one book that owns it.
+> At the consul’s table nobody is hungry, but everybody is afraid.
 
-The Compendium distinguishes three kinds of statement: facts, written plainly; beliefs, always attributed to someone; and the unknown, declared as such.
+Roberto Bisceglie began the Marethar as a setting for tabletop role-playing games. Today it is a world for prose fiction. Its six cultures share an inland sea, much as the peoples of the Mediterranean did in the mid-sixteenth century. They seldom agree on what happened along its shores.
+
+## What the books can tell you
+
+The archives in Premia give a false date for a treaty. That much the [Compendium](books/compendium/03-time.qmd#history) can tell you. Premia takes the treaty as proof that Ashania is its vassal. That is Premia’s claim. Does [Julia Verus](books/portraits/01-sovereigns.qmd#julia-verus-first-consul-of-premia), the consul who defends that claim, know the date is false?
+
+The books leave that question open. Throughout the five volumes, the distinction matters. A fact can be true even if nobody knows it. A belief belongs to someone. Where the answer is unknown, the books say so.
+
+## Reading and reuse
+
+[Read the five books](books/index.qmd) or [download them](downloads.qmd) in PDF, EPUB, ODT or Markdown. The text is available under [CC BY-SA 4.0](license.qmd).
 
 ## Versions
 
+
 Each book carries the version of the canon in which it last changed, and its page lists that change; the full history is in the changelog at the end of the Compendium. Earlier versions stay on the [releases page](https://github.com/projectmarethar/projectmarethar.github.io/releases).
-
-## Author
-
-The Marethar is written by Roberto Bisceglie.

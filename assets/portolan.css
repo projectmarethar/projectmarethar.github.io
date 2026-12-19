@@ -1,0 +1,46 @@
+main.content:has(.mare){max-width:none;width:100%;margin-top:0}
+main:has(.mare) #title-block-header{display:none}
+.mare{--rust:#8a3b24;--sea:#164852;--rule:#c9bda6;font:1.28rem/1.53 "EB Garamond",Georgia,serif}
+.quarto-dark .mare{--rust:#efbc89;--sea:#abd8d3;--rule:#516365}
+main.content .mare p{text-align:left;hyphens:none;margin:0 0 .72em}
+.eclipse{background:radial-gradient(circle at 75% 47%,#194851,#082830 72%);color:#fff3dd;display:grid;grid-template-columns:minmax(0,1fr) 24%;align-items:center;padding:2.4rem max(5%,calc((100% - 960px)/2));border-bottom:4px double #c59657}
+.eclipse img{width:100%;height:auto;max-width:210px;justify-self:center}
+.proem{font-size:clamp(1.24rem,2vw,1.66rem);line-height:1.35;max-width:35rem}
+.mare .rubric{font:600 .76rem/1.5 Georgia,serif;letter-spacing:.19em;text-transform:uppercase;color:var(--rust)}
+.harbour{display:grid;background:#0b3038;border-bottom:4px double #c59657}
+.harbour img,.banquet img{display:block;width:100%;height:auto}
+.harbour img,.masthead{grid-area:1/1}
+.masthead{position:relative;align-self:end;text-align:center;padding:7% 0 2.5%;background:linear-gradient(transparent,rgba(4,23,29,.92));text-shadow:0 1px 5px #05161c}
+.masthead .rubric,.eclipse .rubric{color:#ffda9f}
+.eclipse .rubric{margin-bottom:1.2rem}
+.banquet{margin:0 0 1.5rem}
+.banquet figcaption{text-align:center;font-style:italic;padding:.55rem 0;border-bottom:1px solid currentColor}
+@media(max-width:780px){
+.harbour img{grid-area:auto;aspect-ratio:1.55;object-fit:cover;object-position:100% center}
+.masthead{grid-area:auto;padding:1.2rem .35rem;background:none}
+}
+.mare h1,.mare h2,.register span{font-family:Cinzel,Georgia,serif;font-weight:400;line-height:1.16;letter-spacing:-.025em}
+.mare h1{color:#fff3dd;font-size:clamp(2rem,5.45vw,4.6rem);margin:0 0 .15em}
+.mare a.read{display:inline-block;font-size:1.13rem;color:#f5ca8f;text-decoration:underline;text-underline-offset:.4em;margin:.6em 0}
+.mare a.read:hover{color:white}
+.folio{width:min(90%,960px);margin:3.3rem auto}
+.mare h2{color:var(--sea);font-size:clamp(1.65rem,3vw,2.4rem);padding:0;border:0;margin:0 0 .6em}
+.folio>p{max-width:46rem}
+.folio .rubric{margin:3rem 0 1rem}
+.register a{display:grid;grid-template-columns:2rem 32% 1fr auto;align-items:center;gap:1rem;color:inherit;text-decoration:none;padding:1.22rem 0;border-top:1px solid var(--rule)}
+.register a:last-child{border-bottom:1px solid var(--rule)}
+.register a:after{content:"→";color:var(--rust)}
+.register small{color:var(--rust);text-align:center}
+.register span{color:var(--sea);font-size:1.32rem}
+.register a:hover span{text-decoration:underline;text-underline-offset:.22em}
+main.content .mare .editions{margin:2.5rem auto;text-align:center;font-size:1.1rem}
+@media(max-width:780px){
+.eclipse{grid-template-columns:1fr;padding:1.5rem 6% 2.4rem}
+.eclipse img{grid-row:1;width:min(30vw,135px);margin-bottom:1rem}
+.mare h1{font-size:9.6vw}
+.mare .rubric{font-size:.68rem}
+.register a{grid-template-columns:1.4rem 1fr auto;gap:.45rem}
+.register em{grid-column:2;font-size:1.13rem}
+.register a:after{grid-column:3;grid-row:1}
+main.content p,main.content li{text-align:left}
+}
