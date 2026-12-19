@@ -275,11 +275,20 @@ def build_book(book):
 
 def build_list(built):
     lines = ["---", "title: The Books",
-             "description: The Marethar Compendium and its companion books.", "---", "",
+             "description: The Marethar Compendium, its companion books, the Atlas and the fiction.", "---", "",
              "::: {.book-list}"]
+    sections = []
     for b in built:
-        lines.append(f"## [{b['title']}]({b['book']['slug']}/index.qmd)\n")
-        lines.append(b["book"].get("blurb", "") + "\n")
+        sec = b["book"].get("section", "The World")
+        if sec not in sections:
+            sections.append(sec)
+    for sec in sections:
+        if len(sections) > 1:
+            lines.append(f"# {sec}\n")
+        for b in built:
+            if b["book"].get("section", "The World") == sec:
+                lines.append(f"## [{b['title']}]({b['book']['slug']}/index.qmd)\n")
+                lines.append(b["book"].get("blurb", "") + "\n")
     lines.append(":::")
     write(ROOT / "books" / "index.qmd", "\n".join(lines))
 

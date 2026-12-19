@@ -7,6 +7,7 @@
 # blurb    one line for the book list
 # formats  the files of the release (default: pdf, epub, odt, md)
 # assets   a folder beside the source to copy next to the pages (images)
+# section  the heading the book stands under in the list (default: The World)
 
 books:
   - id: marethar_compendium
@@ -46,3 +47,10 @@ books:
     formats: [pdf, plates]
     assets: plates
     blurb: "Six plates: the sea, the states, lands and waters, the cultures, the faiths, ports and routes."
+
+  - id: marethar_letters_from_fahya
+    source: sources/marethar_letters_from_fahya/marethar_letters_from_fahya.md
+    slug: letters-from-fahya
+    split: 1
+    section: Fiction
+    blurb: "A clerk of the Imperial Archive inventories a forgotten shelf, and writes to the friend he left behind."

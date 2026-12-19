@@ -49,6 +49,8 @@ jobs:
               - 'sources/marethar_tongues/**'
             marethar_atlas:
               - 'sources/marethar_atlas/**'
+            marethar_letters_from_fahya:
+              - 'sources/marethar_letters_from_fahya/**'
 
   release:
     needs: detect-changes
