@@ -1,9 +1,9 @@
 ---
 title: "The Marethar Compendium"
 subtitle: "How the world works"
-version: 2.12.0
+version: 2.12.1
 date: 2026-12-19
-latest_update: "T03: the Portolan names seventeen rivers and three lesser ranges, the names the Atlas needs (chapter 02, Rivers and Ranges)."
+latest_update: "Portolan: the Leukon runs to the north-east coast."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -1839,6 +1839,10 @@ This work is released under the Creative Commons Attribution-ShareAlike 4.0 Inte
 ## Changelog
 
 The Compendium uses semantic versioning. A change that is not backward compatible (a renamed place, a moved date, a changed number that other texts rely on) raises the major version and gets a row in `REMAPPING.md`.
+
+### 2.12.1 (19 December 2026)
+
+- Portolan: the Leukon runs to the north-east coast; the Rashian lands are Aridonian (chapter 02, Rivers and Ranges). The map data now follow the canon on cultures (one culture for each nation), on the climate of the north (ice only on the high mountains) and on the Qadmath Desert.
 
 ### 2.12.0 (19 December 2026)
 

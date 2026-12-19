@@ -1,9 +1,9 @@
 ---
 title: "The Portolan of the Marethar"
 subtitle: "Cities, places, ports and routes"
-version: 2.12.0
+version: 2.12.1
 date: 2026-12-19
-latest_update: "T03: the Portolan names seventeen rivers and three lesser ranges, the names the Atlas needs (chapter 02, Rivers and Ranges)."
+latest_update: "Portolan: the Leukon runs to the north-east coast."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -140,7 +140,7 @@ The great rivers and the four great ranges (Orethia, the Western Mountains, the 
 | Qadir | Rashia; from the uplands of Khaldun to the sea at Marsa Qadira; about 2,200 km |
 | Safra | Rashia; from Al-Qamar, joins the Qadir near Fahya; about 1,250 km |
 | Zarqa | Rashia; from Alak to the east coast in League waters; about 2,200 km |
-| Leukon | Rashia; through the Lysandrian lands to the north-east coast; about 780 km |
+| Leukon | Rashia; to the north-east coast, west of the Rashian Mountains; about 780 km |
 | Hadra | Dajilia; to the sea at Nabad; about 1,850 km |
 | Karsu | From the Karsuq Mountains, across Hamania, into the Hadra in Dajilia; about 1,000 km |
 | Mira | Linia and Ashania; to the Occiduan Sea at Mirath; about 750 km |
