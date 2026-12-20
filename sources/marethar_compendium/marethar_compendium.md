@@ -1,9 +1,9 @@
 ---
 title: "The Marethar Compendium"
 subtitle: "How the world works"
-version: 2.15.0
+version: 2.15.1
 date: 2026-12-20
-latest_update: "The Daybook, second edition completed: chapters 10 to 18 enlarged, new chapters Public Life (17), How It Feels (19) and an Index (20)."
+latest_update: "Compendium 01 and Portolan 02 aligned with the map: the sea measures about 5,200 km from west to east and about 11 million km²."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -41,7 +41,7 @@ The full history is in chapter 02.
 
 ## The Marethar
 
-The Marethar is an inland sea, enclosed by great continental masses. It measures about 5,700 km from west to east and covers about 10 million km²: four times the Mediterranean. Its waters are deep, salt and rich in minerals, scattered with fortified islands, sunken reefs and ruins that rise only with the inverse tides. To someone watching from the shore it is a calm, salt belly, until it decides not to be.
+The Marethar is an inland sea, enclosed by great continental masses. It measures about 5,200 km from west to east and covers about 11 million km²: more than four times the Mediterranean. Its waters are deep, salt and rich in minerals, scattered with fortified islands, sunken reefs and ruins that rise only with the inverse tides. To someone watching from the shore it is a calm, salt belly, until it decides not to be.
 
 The sea joins every shore. It is a commercial, spiritual and military artery, and no nation thinks of it as neutral: every power tries to hold its headlands, straits, islands and ports. Whoever holds a port holds a season.
 
@@ -77,7 +77,7 @@ The most crowded lands are the plains of Linia, the valley of the Dor and the hi
 
 **The Western Mountains.** They divide the Empire of Doria from the Republic of Premia. From afar they are a wall; close by, a vertical maze of forgotten paths and abandoned mines. They give gold, iron and coal, and shelter to bandits, hermits and peoples who chose to obey no king. Along the ridge between Doria and Premia every official map bends the border to its own advantage, and village families live under two laws and three moral codes. Border quarrels, digging rights and access to springs breed feuds that last for generations.
 
-**The Rashian Mountains.** In the north-east, from the heart of Rashia to the north-east coast, the cradle of the Rashian Empire: higher and colder than the western range. The mines never sleep; out of them come gems, rare powders and ores for alchemical alloys. Mountain rites scrape the rock, priests tattoo the granite. Those born here walk on hard feet and speak with a sharp tongue. Khaldun, the "mother of legions", lies in their valleys. The traffic in forbidden ores thrives, and military control is tight.
+**The Rashian Mountains.** In the north-east, from the heart of Rashia to the north-east coast, the cradle of the Rashian Empire: lower than the western range, but colder. The mines never sleep; out of them come gems, rare powders and ores for alchemical alloys. Mountain rites scrape the rock, priests tattoo the granite. Those born here walk on hard feet and speak with a sharp tongue. Khaldun, the "mother of legions", lies in their valleys. The traffic in forbidden ores thrives, and military control is tight.
 
 **Orethia, the sworn mountains.** In the heart of Tir Ardain rise the mountains the Orethians call Orethia. They are not only barriers: they are caskets of memory. Every peak is a sentry and every valley a court; every summit has a name no longer spoken, every gorge an oath never revoked. In the border gorges feuds pass down like vocations. Weapons forged on the heights are blessed three times: at the start, at the end and at the first kill. Some mines are still worked; others were sealed not because they ran out, but because, the miners say, they found something that was not stone. The mute mines give metals that make no sound. The high shrines are silent, and guarded. Iron, tin, black copper and ritual stone are their wealth.
 
@@ -1843,6 +1843,10 @@ This work is released under the Creative Commons Attribution-ShareAlike 4.0 Inte
 ## Changelog
 
 The Compendium uses semantic versioning. A change that is not backward compatible (a renamed place, a moved date, a changed number that other texts rely on) raises the major version and gets a row in `REMAPPING.md`.
+
+### 2.15.1 (20 December 2026)
+
+- Compendium 01 and Portolan 02 aligned with the map: the sea measures about 5,200 km from west to east and about 11 million km²; the Rashian Mountains are lower than the Western Mountains but colder; the Serran Mountains, not the Sharqi, are the highest range around the sea.
 
 ### 2.15.0 (20 December 2026)
 

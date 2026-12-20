@@ -1,9 +1,9 @@
 ---
 title: "The Portolan of the Marethar"
 subtitle: "Cities, places, ports and routes"
-version: 2.14.0
+version: 2.15.1
 date: 2026-12-20
-latest_update: "Portolan: four new lesser places, Valtrium, Per-Senu, Bir Sabiq and Dún Lorcáin, and the Halmyra quarter of Lysandria (chapters 01 and 02)."
+latest_update: "Compendium 01 and Portolan 02 aligned with the map: the sea measures about 5,200 km from west to east and about 11 million km²."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -156,8 +156,8 @@ The great rivers and the four great ranges (Orethia, the Western Mountains, the 
 | Velia | Rises in Premia and joins the Dor in southern Doria; about 1,250 km |
 
 | Range | Where |
-| ---------------- | -------------------------------------- |
-| Sharqi Mountains | East of Rashia and Dajilia, beyond their borders; the highest of the lands around the sea |
+| ---------------- | -------------------------------------------- |
+| Sharqi Mountains | East of Rashia and Dajilia, beyond their borders; summits above 5,000 m, with only the Serran and Calvine Mountains higher |
 | Serran Mountains | South-western Linia, towards the Occiduan Sea; snow lies on their summits all year |
 | Calvine Mountains | South-eastern Linia, facing Allasia across the strait |
 
