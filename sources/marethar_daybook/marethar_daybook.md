@@ -1,7 +1,7 @@
 ---
 title: "The Daybook of the Marethar"
 subtitle: "Daily life of the six cultures"
-version: 2.15.0
+version: 2.16.0
 date: 2026-12-20
 latest_update: "The Daybook, second edition completed: chapters 10 to 18 enlarged, new chapters Public Life (17), How It Feels (19) and an Index (20)."
 author: Roberto Bisceglie
@@ -721,7 +721,7 @@ Bandits on the mountain roads, deserters after every war, wolves in the north, t
 
 A **galley** is fast, crowded and wet. Rowers sit three to a bench, chained if they are slaves or convicts, free if they are paid; they sleep at their oars and eat ship's biscuit, beans and watered wine. The smell of a war galley carries far downwind, and sailors say they can smell a Linian fleet before they see it. Galleys hug the coast and spend the nights in harbour or on beaches.
 
-A **carrack** is slow, high and roomy. Its crew sleeps on deck or in the hold among the cargo; passengers rent a space on deck marked with chalk, or a cabin in the stern castle if they are rich. Meals are cooked on a firebox of bricks and sand on deck, when the sea allows. Passengers bring their own food, bedding and chamber pot. A crossing from Dor to Fahya takes thirty to forty days (Portolan, chapter 03), and the passengers are sick of each other by the tenth.
+A **carrack** is slow, high and roomy. Its crew sleeps on deck or in the hold among the cargo; passengers rent a space on deck marked with chalk, or a cabin in the stern castle if they are rich. Meals are cooked on a firebox of bricks and sand on deck, when the sea allows. Passengers bring their own food, bedding and chamber pot. A crossing from Dor to Fahya takes thirty to forty days (Portolan, chapter 12), and the passengers are sick of each other by the tenth.
 
 Every ship has its rules: no whistling, no cutting hair or nails at sea, no women aboard on some ships and women captains on others, a coin under the mast, a name never changed. Every crew has its saint, its god or its spirit, and every ship its rat-catcher.
 
