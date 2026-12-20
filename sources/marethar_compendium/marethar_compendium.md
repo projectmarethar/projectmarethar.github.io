@@ -1,9 +1,9 @@
 ---
 title: "The Marethar Compendium"
 subtitle: "How the world works"
-version: 2.19.0
+version: 2.20.0
 date: 2026-12-20
-latest_update: "Tongues and Names, second edition completed: a chapter for each language (5 to 10) with sound, shape, registers, dialects, lexicon, place-name elements and sayings."
+latest_update: "Portraits, second edition begun: new Introduction (1)."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -1797,6 +1797,10 @@ This work is released under the Creative Commons Attribution-ShareAlike 4.0 Inte
 ## Changelog
 
 The Compendium uses semantic versioning. A change that is not backward compatible (a renamed place, a moved date, a changed number that other texts rely on) raises the major version and gets a row in `REMAPPING.md`.
+
+### 2.20.0 (20 December 2026)
+
+- Portraits, second edition begun: new Introduction (1); the eleven sovereigns enlarged with appearance, family and heirs, power, aims and deadlines, fears and reputation (2); the figures of the moment told as situations, with names for the Popular Prefect, the promoters of the king of the borders, the vanished consul and the listener of Caladir, and a new figure, the chart-maker Myrsilos (7). The other figures move unchanged into chapters 4, 5, 6 and 9.
 
 ### 2.19.0 (20 December 2026)
 
