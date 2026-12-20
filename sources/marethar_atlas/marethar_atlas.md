@@ -1,9 +1,9 @@
 ---
 title: "The Marethar Atlas"
 subtitle: "Plates of the sea and the lands around it"
-version: 2.16.0
+version: 2.21.1
 date: 2026-12-20
-latest_update: "The Portolan, second edition begun: the book is arranged by the seven regions of the Atlas sheets."
+latest_update: "The Atlas redrawn after the revision of the companion books: it now draws Valtrium, Per-Senu, Bir Sabiq, Dún Lorcáin, the White Springs and the northern Rhithian isles (Kalymna, Thera Mikra, Skiathe, Melaina)."
 author: Roberto Bisceglie
 lang: en
 ---
