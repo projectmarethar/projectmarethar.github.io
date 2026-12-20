@@ -1,9 +1,9 @@
 ---
 title: "The Marethar Compendium"
 subtitle: "How the world works"
-version: 2.17.0
+version: 2.18.0
 date: 2026-12-20
-latest_update: "The Portolan, second edition completed: the seven regional chapters (4 to 10) with land, rivers, enlarged city entries and roads."
+latest_update: "Tongues and Names, second edition begun: new chapters Introduction (1), The Languages of the Marethar (2), Scripts and Reading (3) and The Trade Tongue (4), with a pronunciation key for each language and a word list of the trade tongue."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -1797,6 +1797,10 @@ This work is released under the Creative Commons Attribution-ShareAlike 4.0 Inte
 ## Changelog
 
 The Compendium uses semantic versioning. A change that is not backward compatible (a renamed place, a moved date, a changed number that other texts rely on) raises the major version and gets a row in `REMAPPING.md`.
+
+### 2.18.0 (20 December 2026)
+
+- Tongues and Names, second edition begun: new chapters Introduction (1), The Languages of the Marethar (2), Scripts and Reading (3) and The Trade Tongue (4), with a pronunciation key for each language and a word list of the trade tongue; Names and Titles and Address move to chapters 11 and 12.
 
 ### 2.17.0 (20 December 2026)
 
