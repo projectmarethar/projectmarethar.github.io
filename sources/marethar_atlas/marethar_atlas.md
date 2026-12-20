@@ -1,16 +1,16 @@
 ---
 title: "The Marethar Atlas"
 subtitle: "Plates of the sea and the lands around it"
-version: 2.14.0
+version: 2.16.0
 date: 2026-12-20
-latest_update: "Portolan: Darhan lies about 170 km south-west of Busgalerey, on the road to Meshdad (chapter 01)."
+latest_update: "The Portolan, second edition begun: the book is arranged by the seven regions of the Atlas sheets."
 author: Roberto Bisceglie
 lang: en
 ---
 
 The Atlas draws what the Compendium and the Portolan hold, and adds nothing to the canon. Plates 1 to 6 show the whole sea; plates 7 to 13 are regional sheets with every place of the Portolan and a lettered grid. Each plate is an A4 landscape page; the PDF holds them all.
 
-Places drawn on the sheets: Al-Qamar, Alak, Allasia, Aurelinum, Bir Sabiq, Busgalerey, Caladir, Carn Nathrach, Corvalis, Darhan, Dercoill, Dor, Dungelach, Durtus, Dún Lorcáin, Elaranor, Fahya, Falah-Sen, Hesuar, Inbhir Dubh, Karsuq, Khaldun, Livia, Lurocedina, Lutria, Lysandria, Marnorum, Marsa Qadira, Meshdad, Mirath, Nabad, Nehelet, Per-Senu, Preiacoria, Ral-Tesh, Valtrium, Velhan, Vera, Vorr, Zarhabil.
+Places drawn on the sheets: Al-Qamar, Alak, Allasia, Aurelinum, Bir Sabiq, Busgalerey, Caladir, Carn Nathrach, Corvalis, Darhan, Dercoill, Dor, Dungelach, Durtus, Dún Lorcáin, Elaranor, Fahya, Falah-Sen, Hesuar, Inbhir Dubh, Kalymna, Karsuq, Khaldun, Livia, Lurocedina, Lutria, Lysandria, Marnorum, Marsa Qadira, Melaina, Meshdad, Mirath, Nabad, Nehelet, Per-Senu, Preiacoria, Ral-Tesh, Skiathe, Thera Mikra, Valtrium, Velhan, Vera, Vorr, White Springs, Zarhabil.
 
 # The Plates
 
