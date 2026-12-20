@@ -1,9 +1,9 @@
 ---
 title: "The Marethar Compendium"
 subtitle: "How the world works"
-version: 2.16.0
+version: 2.17.0
 date: 2026-12-20
-latest_update: "The Portolan, second edition begun: the book is arranged by the seven regions of the Atlas sheets."
+latest_update: "The Portolan, second edition completed: the seven regional chapters (4 to 10) with land, rivers, enlarged city entries and roads."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -73,17 +73,11 @@ The winds have names in every language. The best known is the east wind, dry and
 
 The most crowded lands are the plains of Linia, the valley of the Dor and the hills of Ashania and Premia. Deserts, uplands and northern forests are almost empty: one can travel for days without meeting a village.
 
-## The Mountains
+## The Lands
 
-**The Western Mountains.** They divide the Empire of Doria from the Republic of Premia. From afar they are a wall; close by, a vertical maze of forgotten paths and abandoned mines. They give gold, iron and coal, and shelter to bandits, hermits and peoples who chose to obey no king. Along the ridge between Doria and Premia every official map bends the border to its own advantage, and village families live under two laws and three moral codes. Border quarrels, digging rights and access to springs breed feuds that last for generations.
+Around the sea lie mountains, plains, forests, grasslands, marshes, deserts and islands. The highest ranges are in the south and the east: the Serran and Calvine Mountains of Linia, above 5,000 m, and the Sharqi Mountains beyond Rashia; Orethia, the sworn mountains of the Orethians, holds the north; the Western Mountains divide Doria from Premia, and the Rashian Mountains are the cradle of the Rashian Empire. The great farmed lands are the delta and valley of the Dor, the plains of Linia, the hills of Ashania and Premia, the plains of Tir Ardain and the irrigated plains of Rashia and Hamania. The grasslands of Dajilia, the marshes of Meshdad and the deserts of the Qadmath and the Suleiman fill the dry south-east. The island of Allasia is the largest of the sea; the Rhithian isles of the League and the lesser islands of the open sea are scattered on several coasts; to the south-west lies the Occiduan Sea, which does not join the Marethar.
 
-**The Rashian Mountains.** In the north-east, from the heart of Rashia to the north-east coast, the cradle of the Rashian Empire: lower than the western range, but colder. The mines never sleep; out of them come gems, rare powders and ores for alchemical alloys. Mountain rites scrape the rock, priests tattoo the granite. Those born here walk on hard feet and speak with a sharp tongue. Khaldun, the "mother of legions", lies in their valleys. The traffic in forbidden ores thrives, and military control is tight.
-
-**Orethia, the sworn mountains.** In the heart of Tir Ardain rise the mountains the Orethians call Orethia. They are not only barriers: they are caskets of memory. Every peak is a sentry and every valley a court; every summit has a name no longer spoken, every gorge an oath never revoked. In the border gorges feuds pass down like vocations. Weapons forged on the heights are blessed three times: at the start, at the end and at the first kill. Some mines are still worked; others were sealed not because they ran out, but because, the miners say, they found something that was not stone. The mute mines give metals that make no sound. The high shrines are silent, and guarded. Iron, tin, black copper and ritual stone are their wealth.
-
-**The Karsuq Mountains.** In the south-east, in Hamania. They give black copper and hold Karsuq, the city dug downwards.
-
-**The Elara Hills.** High wooded hills of Ashania, where the stone of the false third crown was found.
+Each of these lands, with its heights, rivers, cities and roads, is described in the Portolan, region by region.
 
 ## The Sacred Forests
 
@@ -91,47 +85,7 @@ The forests along the Marethar, from the hills of Ashania to the inner valleys o
 
 The forests give ritual timber, rare herbs, mushrooms that bring visions, and secrets nobody has written down. They are places of conflict: between druids and engineers, between those who want to cut and those who want to keep, between villages that claim right of way. Every year, in the forests, someone disappears.
 
-Other forests: the **forest of Aurel**, in Premia, with its ceremonial clearings; the **forests of Linia**, which give timber for the imperial fleet; the **forests of Dercoill**, disputed among the houses of Tir Ardain; the woods around **Fahya**, in Rashia.
-
-## Plains and Hills
-
-**The Plains of Linia.** The Plains of Marnorum and the lands around them are the most farmed in the Aurelian world: wheat, vine and olive, on great estates worked by tenants, serfs and slaves.
-
-**The Delta of the Dor.** The granary of the Marethar. The river Dor rises at the White Springs, flows down the terraces of Doria across the Plains of Hesuar and opens into a delta of canals, dams and storehouses. The soil is black, split by irrigation channels like veins on a fertile skin. Whoever holds the waters holds the bread, and in Doria bread is worth more than gold.
-
-**The Plains of Tir Ardain.** The river valley that runs from Dungelach down to the sea at Inbhir Dubh, fertile: the granary of the north. The houses fight over it, and peasant risings are frequent in years of bad harvest.
-
-**The Hills of Ashania.** Gentle only to those who do not have to climb them on foot. Known for sour wines and olives picked at night, under the white moon, and for the silent duels between rival noble families. Behind every vineyard lies an old vengeance.
-
-**The Plains of Preiacoria and the Hills of Livia.** The farming heart of Premia: wheat, vines, school gardens.
-
-**The Plains of Rashia and Hamania.** Dry plains, watered by canals and wells, where grain and spices are grown and black cattle and horses are bred.
-
-## Grasslands, Marshes and Deserts
-
-**The Grasslands of Dajilia.** Oceans of grass, migrating herds, mounted tribes that leave no tracks but leave laws. Here a given word is worth as much as a treaty cut in stone, and costs more. Cattle, wool and leather are their wealth; grazing routes and disputes between clans are their politics.
-
-**The Marshes of Meshdad.** Soft and damp as the belly of a tired god. They feed, but they also hide and poison. They give rare plants, healing herbs and fish. Every village has a rule that cannot be explained, and everyone says they are not afraid. In the **Delta of Meshdad** fishermen, alchemists and smugglers compete for the same stretch of water, often by night.
-
-**The Qadmath Desert.** On the eastern borderland where Rashia, Dajilia and Hamania meet; Dajilia claims it, Rashia crosses it, Hamania trades across it. It is held to be a place of initiation for mages and ascetics: the dunes change direction, some caves fill with sand and open again elsewhere, certain wells seem to listen. Imperial caravans cross it with armed escorts.
-
-**The Suleiman Desert.** In the south-east, in the lands of Meshdad and beyond. Its sand "sings" on windy nights: the song, the caravan drivers say, reveals hidden guilt. Its caves appear and vanish as the dunes move, and no map fixes them twice. Seasoned travellers stop every hour, even without reason, to "reassure the ground". The caravans do not use maps: they use phrases passed down.
-
-The deserts give salt, copper and flowers that open only at night. They are also living borders: they do not divide, they protect what does not want to be found.
-
-## Islands and Coasts
-
-The coasts of the Marethar are less regular than the maps suggest: ragged, full of coves that change name with every captain and of ports that pretend to be neutral. Diplomacy, war, superstition and trade knot together at every tide. Shoals are avoided more from superstition than from seamanship; some lighthouses are lit only if the captain is expected; under the surface old wrecks keep objects nobody claims, and sometimes give them back.
-
-**The island of Allasia.** The largest in the Marethar, in the south, about 280,000 km². Dry and rocky inland, crowded and fertile on the coasts. Across the strait to the south-east, Allasia also holds a stretch of the southern mainland, bordering Linia.
-
-**The islands of the League.** The Rhithian isles and the island cities of the League lie scattered on several coasts: off the north of Tir Ardain, along the west coast near Doria, on the east coast around Lurocedina.
-
-**The Occiduan Sea.** To the south-west lies an outer sea, cold and grey, that does not join the Marethar. The Aurelians call it Mare Occiduo, "the sea of the sunset". Premia and Ashania face it, and so do the western provinces of Linia. Its ports fish, salt and trade along its own coasts; whatever they send to the Marethar goes overland, through Linian roads and Linian customs, to the Linian ports.
-
-**The lesser islands.** The open sea is dotted with small islands that serve whoever can pay for them: military bases, shrines of exiles, smugglers' dens, Thalassian fishing stations. Nothing is neutral between these coasts.
-
-**The sunken ruins.** Among the Thalassian islands, in certain shallows, the inverse tides lay bare ruins of cities no chronicle remembers.
+Where each forest lies is in the Portolan.
 
 ## Vertical Cities
 
@@ -1843,6 +1797,11 @@ This work is released under the Creative Commons Attribution-ShareAlike 4.0 Inte
 ## Changelog
 
 The Compendium uses semantic versioning. A change that is not backward compatible (a renamed place, a moved date, a changed number that other texts rely on) raises the major version and gets a row in `REMAPPING.md`.
+
+### 2.17.0 (20 December 2026)
+
+- The Portolan, second edition completed: the seven regional chapters (4 to 10) with land, rivers, enlarged city entries and roads; new chapters Seas and Coasts (11) and Index of Names (14); stage tables for the main roads and the Dor (12); the strange places located (13). The White Springs and four Rhithian isles (Kalymna, Thera Mikra, Skiathe, Melaina) are placed; Akte is a rock with a lighthouse off Lurocedina; Aurelinum lies west of Preiacoria; the Imperial Mountains are the heights along the southern edge of Linia.
+- Compendium 01: the descriptions of mountains, plains, grasslands, marshes, deserts and islands move to the regional chapters of the Portolan; the northern Rhithian isles lie off the League's north coast.
 
 ### 2.16.0 (20 December 2026)
 
