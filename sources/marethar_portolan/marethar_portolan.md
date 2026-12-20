@@ -1,9 +1,9 @@
 ---
 title: "The Portolan of the Marethar"
 subtitle: "Cities, places, ports and routes"
-version: 2.13.3
-date: 2026-12-19
-latest_update: "Portolan: Darhan lies about 170 km south-west of Busgalerey, on the road to Meshdad (chapter 01)."
+version: 2.14.0
+date: 2026-12-20
+latest_update: "Portolan: four new lesser places, Valtrium, Per-Senu, Bir Sabiq and Dún Lorcáin, and the Halmyra quarter of Lysandria (chapters 01 and 02)."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -43,6 +43,8 @@ lang: en
 **Lurocedina.** The political centre of the League, on the east coast. Arsenals, council palaces, the Hall of the Pact where every year the representatives of the cities renew the common oath. Its market is famous for worked metals and instruments. A short distance away stands an Allasian enclave, which the League watches closely. An old atlas with routes that should not exist has reappeared here. The Academy of the Bridges, the League's school of geometry, has its halls and its uncatalogued stores near the arsenals.
 
 **Lysandria.** City and coast, the seafaring and merchant heart of the League. Its auctions are whispered among the nets, every cry is a plausible lie, the wine barrels have false bottoms, and the fishermen fish only by day. The Corporation of Shipbuilders has its seat here. Some of its quarters hold clandestine print shops.
+
+**Halmyra.** The harbour quarter, between the quays and the hill: rope walks, warehouses, the shipwrights' yards, the fish market, taverns and an assembly porch. About twenty thousand people live here, half of them without citizenship.
 
 ## Kingdom of Tir Ardain
 
@@ -107,8 +109,12 @@ lang: en
 ## Lesser Places
 
 | Place | Description |
-| ---------------------- | -------------------------------------------------- |
+| ---------------------- | ------------------------------------------------------ |
 | Caladir | Thalassian fishing village on a lesser island about 400 km south of Allasia (two or three days' sail), known for its listeners of Tylissara |
+| Valtrium | Aurelian hill town of the Linian interior, three days' walk from the coast, about 280 km south-east of Lutria; walled, with an aqueduct, a bath house and a temple tower of Ralertis |
+| Per-Senu | Dam village on the middle Dor, about 190 km below Nehelet, towards Hesuar; its dam, the dam of Senu, answers to Hesuar |
+| Bir Sabiq | Oasis of the clan al-Sabiq on the edge of Dajilia, where the grasslands meet the Qadmath, about 390 km south-east of Nabad |
+| Dún Lorcáin | Hillfort of Clann Lorcáin in a valley of Tir Ardain, two days below Vorr, about 60 km to the south-east |
 | Carn Nathrach | Orethian mountain shrine among the glaciers of Orethia, about 380 km north of Dungelach |
 | Falah-Sen | Gathering place of the cult of Golat, on the edge of the Qadmath, on the nomad routes about 280 km east of Nabad |
 | Velhan | Ancient groves of the druids of Dimilalica, in the Forests of Mirath, about 110 km north-east of Mirath |

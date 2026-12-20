@@ -1,9 +1,9 @@
 ---
 title: "The Marethar Compendium"
 subtitle: "How the world works"
-version: 2.13.3
-date: 2026-12-19
-latest_update: "Portolan: Darhan lies about 170 km south-west of Busgalerey, on the road to Meshdad (chapter 01)."
+version: 2.14.0
+date: 2026-12-20
+latest_update: "The Daybook, second edition: the book is now arranged by theme."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -340,7 +340,7 @@ Six cultures live in the Marethar. A culture is not a state: the Aurelians are t
 
 The figures count people by culture, not by state, and every state holds more than one people. Peoples meet along the borders: Orethians in the northern uplands of Doria and Naharim in the southern valleys of Tir Ardain; Lysandrians along the north coast, in Tir Ardain and in the north of Rashia; Aurelians on the southern mainland of Allasia. Allasia is Thalassian only in half; other Thalassians live in coastal communities of the League, Linia and Tir Ardain. Smaller minorities (Aridonian merchants at Lurocedina, Orethian exiles in Premia, slaves of every origin) do not change the totals.
 
-The table, dress, feasts and leisure of each culture, and the customs of daily life shared by all (travel, hospitality, birth, marriage, learning, medicine, prices), are in the Daybook. Languages, scripts and names are in Tongues and Names.
+How each people lives from day to day (house, table, dress, water, feasts, travel, the stages of life, prices) is in the Daybook. Languages, scripts and names are in Tongues and Names.
 
 ## Aurelians
 
@@ -1274,7 +1274,7 @@ Pulbium, the Ancient, is the god of the ancient Aurelian empire: guardian of anc
 
 Few Aurelians pray to Pulbium in the privacy of their homes; all take part in his public rites. The priestly college numbers about 25,000 priests, trained in medicinal herbs and the care of souls, and officiates with offerings of grain and wine, collective meditations and purifications in the harvest seasons. In Premia the Senate recognizes no deity, but the public rites remain Pulbian, because they always have been; every senator has a private altar, and every law, the malicious say, is only a prayer cut in stone instead of papyrus.
 
-The best-loved Pulbian feast is the **Feast of Lustration**, at the start of spring (the Daybook, chapter 01).
+The best-loved Pulbian feast is the **Feast of Lustration**, at the start of spring (the Daybook, chapter 16).
 
 ## Druidism of Dimilalica
 
@@ -1843,6 +1843,11 @@ This work is released under the Creative Commons Attribution-ShareAlike 4.0 Inte
 ## Changelog
 
 The Compendium uses semantic versioning. A change that is not backward compatible (a renamed place, a moved date, a changed number that other texts rely on) raises the major version and gets a row in `REMAPPING.md`.
+
+### 2.14.0 (20 December 2026)
+
+- The Daybook, second edition: the book is now arranged by theme. New chapters 1 to 9 (Introduction with six ordinary places, The Grain of the World, Moons and Seasons, Wind, Weather and the Sea, The Senses of a Town, The Day, Water and Washing, House and Street, Food and Drink). The earlier text is kept and moved into chapters 9 to 18.
+- Portolan: four new lesser places, Valtrium, Per-Senu, Bir Sabiq and Dún Lorcáin, and the Halmyra quarter of Lysandria (chapters 01 and 02).
 
 ### 2.13.3 (19 December 2026)
 
