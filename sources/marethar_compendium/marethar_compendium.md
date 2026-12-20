@@ -1,7 +1,7 @@
 ---
 title: "The Marethar Compendium"
 subtitle: "How the world works"
-version: 2.21.0
+version: 2.21.1
 date: 2026-12-20
 latest_update: "Portraits, second edition begun: new Introduction (1)."
 author: Roberto Bisceglie
@@ -1797,6 +1797,10 @@ This work is released under the Creative Commons Attribution-ShareAlike 4.0 Inte
 ## Changelog
 
 The Compendium uses semantic versioning. A change that is not backward compatible (a renamed place, a moved date, a changed number that other texts rely on) raises the major version and gets a row in `REMAPPING.md`.
+
+### 2.21.1 (20 December 2026)
+
+- The Atlas redrawn after the revision of the companion books: it now draws Valtrium, Per-Senu, Bir Sabiq, Dún Lorcáin, the White Springs and the northern Rhithian isles (Kalymna, Thera Mikra, Skiathe, Melaina); state names and place names are kept inside the frame of every sheet.
 
 ### 2.21.0 (20 December 2026)
 
