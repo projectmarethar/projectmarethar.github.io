@@ -1,9 +1,9 @@
 ---
 title: "The Marethar Compendium"
 subtitle: "How the world works"
-version: 2.14.0
+version: 2.15.0
 date: 2026-12-20
-latest_update: "The Daybook, second edition: the book is now arranged by theme."
+latest_update: "The Daybook, second edition completed: chapters 10 to 18 enlarged, new chapters Public Life (17), How It Feels (19) and an Index (20)."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -362,7 +362,7 @@ The Aurelian family is a small republic. The head of the family, man or woman, a
 
 ### Death and Memory
 
-Aurelians burn their dead and keep the ashes in urns, in family tombs along the roads outside the city. Noble families keep the wax masks of their ancestors at home and carry them in procession at funerals. To forget an ancestor's name is a disgrace; to erase it from a stone is a sentence, which Aurelian courts pass on traitors.
+Aurelians hold that the dead live on as long as their names are spoken and their masks are kept. To forget an ancestor's name is a disgrace; to erase it from a stone is a sentence, which Aurelian courts pass on traitors. Funerals and tombs are in the Daybook, chapter 15.
 
 ### Tensions
 
@@ -401,7 +401,7 @@ The role of women varies from clan to clan. In some tribes of Dajilia and the in
 
 ### Death and Memory
 
-The Aridonian dead are buried quickly, within the day, wrapped in seamless linen. Families plant a tree on the grave, or choose one already growing, and from then on that tree bears the name of the dead. In the sacred woods of Shahin every tree is an ancestor. "Whoever forgets his grandfather's name loses his shadow," says the proverb; and those who sleep under certain ancient trees swear they hear voices speaking forgotten names.
+For the Aridonians every tree of the sacred woods of Shahin is an ancestor, and the tree that bears a dead person's name keeps that person in the world. "Whoever forgets his grandfather's name loses his shadow," says the proverb; and those who sleep under certain ancient trees swear they hear voices speaking forgotten names. Burial and mourning are in the Daybook, chapter 15.
 
 ### Tensions
 
@@ -434,7 +434,7 @@ The Naharim family is extended and spiritual. Whoever eats at the same table for
 
 ### Death and Memory
 
-The Naharim dead are entrusted to the river: the bodies are prepared, wrapped in linen and laid in reed boats that the current carries towards the delta. Noble families have tombs cut into the cliffs above the Dor, decorated with scenes from the life of the dead. It is believed that the waters of Hesuar, the marsh city, keep the memory of everything entrusted to them.
+The Naharim believe the river carries the dead towards the delta and keeps what is entrusted to it: it is believed that the waters of Hesuar, the marsh city, keep the memory of everything entrusted to them. The funeral boats and the cliff tombs are in the Daybook, chapter 15.
 
 ### Tensions
 
@@ -467,7 +467,7 @@ Lysandrian families are more ideological than biological: they form around a wor
 
 ### Death and Memory
 
-The Lysandrians bury their dead in necropolises outside the walls, with a stele bearing the name, the city and, for sailors, the ship. Those who died at sea have an empty stele on the shore. Every year, on the day of shipwrecks, families throw garlands of flowers into the sea for Thalassos.
+The Lysandrians give their dead to the city and, if they died at sea, to Thalassos. A dead man without a stele has no city. Necropolises, empty steles and the day of shipwrecks are in the Daybook, chapter 15.
 
 ### Tensions
 
@@ -510,7 +510,7 @@ The Orethians swear on their weapons. The warrior lays sword or spear before him
 
 ### Death and Memory
 
-The Orethian dead are laid in the hollows of the mountain, dressed in their weapons and torcs, and their names are added to the clan genealogy. Chiefs rest under mounds of earth and stone, with their chariot, their weapons and their feasting cups. The shamans of Sinnsiara guard the hollows; the Orethians say the ancestors can be questioned there, and that sometimes they answer. Whoever dies far from the mountain without his bones coming home has "left the rock", and has no name any more.
+The Orethians hold that the dead stay in the mountain: the shamans of Sinnsiara guard the hollows, where, the Orethians say, the ancestors can be questioned, and sometimes they answer. Whoever dies far from the mountain without his bones coming home has "left the rock", and has no name any more. Burial in the hollows and under mounds is in the Daybook, chapter 15.
 
 ### Tensions
 
@@ -559,7 +559,7 @@ The oldest symbol of the Thalassians is the **double axe**: two opposed blades o
 
 ### Death and Memory
 
-The Thalassians give their dead to the sea. On a wooden oar they carve, in the ancient linear script of the palaces, the name of the dead, the ship and the unpaid debts; the oar goes with the body, or replaces it if the body is lost. The priestly families instead lay their dead in tholos tombs dug into the hills, with jars, seals and double axes. It is believed that the dead become part of Tylissara, the spirit of the sea, and that their memories melt into the water. Some oars, fishermen say, come back to shore years later, and whoever holds them hears the dead speak.
+The Thalassians believe that the dead become part of Tylissara, the spirit of the sea, and that their memories melt into the water. Some oars, fishermen say, come back to shore years later, and whoever holds them hears the dead speak. The funeral oars and the tholos tombs are in the Daybook, chapter 15.
 
 ### Tensions
 
@@ -1843,6 +1843,11 @@ This work is released under the Creative Commons Attribution-ShareAlike 4.0 Inte
 ## Changelog
 
 The Compendium uses semantic versioning. A change that is not backward compatible (a renamed place, a moved date, a changed number that other texts rely on) raises the major version and gets a row in `REMAPPING.md`.
+
+### 2.15.0 (20 December 2026)
+
+- The Daybook, second edition completed: chapters 10 to 18 enlarged, new chapters Public Life (17), How It Feels (19) and an Index (20).
+- Compendium 03: the funeral practices move to the Daybook, chapter 15 (Through a Life); each Death and Memory section keeps the beliefs.
 
 ### 2.14.0 (20 December 2026)
 

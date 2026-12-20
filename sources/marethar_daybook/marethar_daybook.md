@@ -1,9 +1,9 @@
 ---
 title: "The Daybook of the Marethar"
 subtitle: "Daily life of the six cultures"
-version: 2.14.0
+version: 2.15.0
 date: 2026-12-20
-latest_update: "The Daybook, second edition: the book is now arranged by theme."
+latest_update: "The Daybook, second edition completed: chapters 10 to 18 enlarged, new chapters Public Life (17), How It Feels (19) and an Index (20)."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -175,11 +175,11 @@ Marethar storms are short and violent (Compendium, chapter 01). On land they fla
 
 In a port town the sea sets the hours, the prices and the moods. In Halmyra the fish market opens when the boats come in, not at a set hour; the price of bread rises when the grain ships are late; the taverns fill when a convoy arrives and empty when it sails. Women whose husbands are at sea meet on the quays in the evening, and their talk is the best news service in the city.
 
-The sea also kills. In every port there are widows, and in every family there is someone who did not come back. Lysandrians raise empty steles for them (Compendium, chapter 03); Thalassians carve funeral oars; Aurelians write their names on the walls of the harbour temple. A sailor who survives a shipwreck is believed to be lucky, and crews compete to hire him.
+The sea also kills. In every port there are widows, and in every family there is someone who did not come back. Lysandrians raise empty steles for them (chapter 15); Thalassians carve funeral oars; Aurelians write their names on the walls of the harbour temple. A sailor who survives a shipwreck is believed to be lucky, and crews compete to hire him.
 
 ## Swimming
 
-Thalassian children swim before they walk (Compendium, chapter 03). Lysandrians of the ports swim well, and swimming races are part of the Sea Feasts. Most Aurelians, Naharim and Orethians do not swim at all, and Aridonians of the desert have never seen enough water to try. A sailor who cannot swim is not rare, and he is not ashamed of it: sailors say that swimming only makes drowning take longer.
+Thalassian children swim before they walk. Lysandrians of the ports swim well, and swimming races are part of the Sea Feasts. Most Aurelians, Naharim and Orethians do not swim at all, and Aridonians of the desert have never seen enough water to try. A sailor who cannot swim is not rare, and he is not ashamed of it: sailors say that swimming only makes drowning take longer.
 
 # 5. The Senses of a Town
 
@@ -215,7 +215,7 @@ Streets are not lit. In Valtrium and Halmyra the rich go out at night with a sla
 
 ## Colour
 
-Colour is wealth. Most people wear the colour of undyed wool or linen: white, grey, brown. Dyes mark rank and money (Daybook, Dress and the Body). The bright colours of a town are on its temples, its shop signs, its painted jars and its boats. In Per-Senu the houses are mud brick, the colour of the river bank, and the shrine of the dam is painted blue and gold; in Caladir the boats are painted with eyes on the bow, in the colours of each family.
+Colour is wealth. Most people wear the colour of undyed wool or linen: white, grey, brown. Dyes mark rank and money (chapter 10). The bright colours of a town are on its temples, its shop signs, its painted jars and its boats. In Per-Senu the houses are mud brick, the colour of the river bank, and the shrine of the dam is painted blue and gold; in Caladir the boats are painted with eyes on the bow, in the colours of each family.
 
 ## Dirt and Refuse
 
@@ -259,9 +259,9 @@ At Dún Lorcáin there is no siesta: the summer is short and the work does not w
 
 ## Afternoon and Evening
 
-The afternoon is for the main work of the artisan, for visits and for the baths. In Valtrium the baths open in the early afternoon, and the town meets there (Daybook, Water and Washing). In Halmyra the assembly meets in the afternoon when there is business, and the porch is full of idlers who come to listen.
+The afternoon is for the main work of the artisan, for visits and for the baths. In Valtrium the baths open in the early afternoon, and the town meets there (chapter 7). In Halmyra the assembly meets in the afternoon when there is business, and the porch is full of idlers who come to listen.
 
-The main meal is in the late afternoon or the evening, after work (Daybook, Food and Drink). Afterwards, in the long evenings of summer, people sit outside their doors, talk with neighbours, walk in the square. In winter they gather around the hearth.
+The main meal is in the late afternoon or the evening, after work (chapter 9). Afterwards, in the long evenings of summer, people sit outside their doors, talk with neighbours, walk in the square. In winter they gather around the hearth.
 
 ## Night
 
@@ -354,7 +354,7 @@ In **Halmyra** most people live in narrow houses of two or three floors, of ston
 
 At **Dún Lorcáin** the roundhouses of the clan are of wattle and daub on a stone base, with conical roofs of thatch and no chimney: the smoke finds its way out through the thatch, which keeps the insects away and blackens everything. In the middle burns the hearth, which is never allowed to go out. Around the walls are the beds, behind wicker screens. The cattle shelter in a byre attached to the house in winter, and their warmth helps.
 
-The hall of the chief is a great rectangular building of timber, with carved posts, shields on the walls, and long benches. There the clan eats, judges, sings and, in winter, sleeps (Daybook, Food and Drink).
+The hall of the chief is a great rectangular building of timber, with carved posts, shields on the walls, and long benches. There the clan eats, judges, sings and, in winter, sleeps (chapter 9).
 
 ## The Thalassian House
 
@@ -378,7 +378,7 @@ Neighbours know everything. In Valtrium a family's standing is judged by who com
 
 # 9. Food and Drink
 
-What people eat, when, with whom and how. The cost of food is in Work and Money.
+What people eat, when, with whom and how. The cost of food is in chapter 13, Work and Money.
 
 ## Staples
 
@@ -463,57 +463,223 @@ Every generation remembers a famine. Bad floods in Doria, dry years in Rashia an
 
 # 10. Dress and the Body
 
-Clothes and marks of rank of each people.
+What people wear, what their clothes say about them, and how they keep and mark the body.
 
-## Aurelians
+## What Everyone Wears
+
+Most people around the Marethar own two sets of clothes: one for work and one for feasts. Clothes are made at home from wool, linen or cotton, worn until they fall apart, patched, cut down for the children, and finally sold to the rag merchant, who sells them to the paper makers. A good cloak is left in a will.
+
+Cloth tells where a person comes from. Wool is the cloth of the north and the hills, linen of the Dor and the islands, cotton of the Aridonian lands and of Doria; silk comes from Allasia, and only the rich wear it. A stranger in the market is known by the weave of his cloak before he opens his mouth.
+
+## Colour and Rank
+
+Dyes are expensive, and colour is the plainest sign of rank.
+
+| Colour | From | Who wears it |
+| -------------------- | ------------------------ | --------------------------------------- |
+| Purple | Shellfish of the Thalassian islands | Linian senators, the doge's house in Allasia, the very rich; forbidden to others by law in Linia |
+| Saffron yellow | Saffron of the islands | Thalassian priestesses and brides; feast clothes everywhere |
+| Indigo blue | Plants grown in Doria and Rashia | Naharim and Aridonian nobles; the blue paint of Caladir's doors |
+| Madder red | Roots grown in Linia and Premia | Soldiers, prosperous craftsmen, Orethian chiefs |
+| Undyed white, grey, brown | Wool and linen as they come | Everyone else |
+
+Black is a colour of mourning only for the Aurelians; for the Naharim the mourning colour is blue, for the Aridonians undyed white, for the Lysandrians grey, for the Orethians no colour at all (they wear their clothes inside out), for the Thalassians sea green.
+
+## The Six Places
+
+- In **Valtrium** the men of the council wear the cloak with the coloured band of their office on market days; the rest of the town wears brown wool, leather aprons and straw hats in summer. Women of the landowning families wear their hair up with silver pins, and count the pins of their rivals.
+- In **Per-Senu** everyone wears white linen, men a kilt and a shirt, women a long shift; children wear nothing until the age of six. The keeper of the dam shaves his head like the priests.
+- In **Bir Sabiq** clothes are wide and layered, against both sun and cold nights. The colour of a turban tells the clan; women of the al-Sabiq wear indigo veils and silver at the ankles, and a bride's dowry is worn on her body.
+- In **Halmyra** sailors go barefoot in short tunics and woollen caps; merchants wear long robes and rings; foreign crews wear what they came in, and the quarter looks like a fair.
+- At **Dún Lorcáin** the clan wears its check in every garment; the chief's torc is gold, the warriors' bronze; children wear their first torc, of twisted leather, at seven.
+- At **Caladir** men wear a loincloth at sea and a short tunic ashore; women wear flounced skirts on feast days; everyone wears a shell or a pearl at the neck.
+
+## Hair and Beards
+
+Hair is a public matter. Aurelian men are clean-shaven, and a beard is a sign of mourning or of a philosopher; Aridonian men are bearded, and to touch another man's beard is an insult or an oath. Naharim priests shave everything; Naharim peasants wear their hair short. Lysandrian men wear short beards, cut in the fashion of their faction. Orethian men wear long moustaches and plaited hair, and cut it only in grief or disgrace. Thalassians of both sexes wear their hair long, and sailors tie it back with a cord.
+
+Women everywhere cover their hair in some public places and not in others: in the temple for the Aurelians, outside the house for the Aridonians of the towns, never for the Thalassians.
+
+## Paint, Scent and Marks
+
+Naharim of both sexes outline their eyes with black against the glare of the river. Aurelian women whiten their faces with lead, which physicians call a slow poison; Thalassian women redden their lips with seaweed dye. Perfume is a luxury of the Aridonian towns, sold in Halmyra at the price of silver.
+
+Some bodies carry permanent marks. Orethian warriors tattoo the endless knot on the forearm after their first battle; Thalassian sailors tattoo the name of their boat; Linian slaves and galley rowers are branded. A brand is a mark no one can hide, and freedmen wear long sleeves for the rest of their lives.
+
+## By People
+
+### Aurelians
 
 Tunics of wool and linen, cloaks fastened with brooches that show rank. The belt is the mark of the free man and of his word: "A man without a belt has no word." Magistrates wear a coloured band on the cloak; the senators of Premia wear it white, those of Linia purple. Women of noble families wear their hair gathered up with silver pins, and a gold pin only if husband or father has held a magistracy.
 
-## Aridonians
+### Aridonians
 
 Cotton tunics, cloaks of rough wool for desert nights, turbans and veils against sun and sand. Colours tell the clan; jewels tell the wealth, and are worn on the body because in the desert wealth must be able to travel. Married women wear rings on their ankles; warriors who have killed in battle wear a red knot in their turban.
 
-## Naharim
+### Naharim
 
 Fine cotton, bright colours, jewels of gold and blue stones. Priests dress in white and shave their heads; priestesses wear wigs braided with gold thread. Peasants work bare-chested and oil their skin against the sun.
 
-## Lysandrians
+### Lysandrians
 
 Short tunics, light cloaks, sandals; sailors go barefoot. The colours of the cities are worn on the sails more than on clothes. Archons wear a ring with the seal of the city; League cartographers a brass astrolabe round the neck, even when they are not at sea.
 
-## Orethians
+### Orethians
 
 Checked and striped wool, in the colours of the clan; cloaks fastened with great brooches; furs in winter, trousers and high boots. Even civilian dress has light plates sewn on chest and shoulders: war is always a possibility. The mark of rank is the **torc**, the rigid ring of twisted gold or bronze worn around the neck: the king and the chiefs wear it in gold, warriors in bronze, and tearing the torc from a defeated enemy is the highest trophy. Smiths wear a leather apron they do not take off even at feasts.
 
-## Thalassians
+### Thalassians
 
 Linen and silk, bright colours, embroidery of the sea. Priestesses wear flounced skirts and open bodices, long hair braided with pearls; men wear loincloths and short tunics, hair long. Jewels of shells and pearls for everyone, of gold for the houses. Sailors wear a silver earring that pays for the funeral if the sea gives back the body.
 
 # 11. Sickness and Healing
 
+What people fall ill of, who heals them, and what they pay.
+
 ## Medicine
 
 Aurelian physicians who study the ancient treatises, druid healers, Naharim priests who heal with water and prayer, Orethian shamans, herbalists of the marshes of Meshdad, alchemists who sell remedies for their weight in gold. Miraculous healings by priests exist, but they are rare and costly. Plagues arrive with the ships, and the ports have quarantine quarters.
 
+## Small Ills and Great Ones
+
+Everyone has bad teeth by forty, worms in the belly some of the time, and a cough in winter. The common killers are the fevers of the marshes and the river banks, the flux of the bowels in summer, wounds that turn bad, childbirth, and the hunger years. Plague comes once or twice in a lifetime, always by sea, and empties whole quarters.
+
+Each place has its own illness. Per-Senu has the river fever, which comes back every summer to those who have had it once; Bir Sabiq has eye sickness from the dust and the glare; Halmyra has every illness of every port; Dún Lorcáin has chest coughs, frostbite and the lung sickness of the miners; Caladir has the bends of the divers, who come up from the deep sponge beds with pains in the joints and sometimes do not walk again.
+
+## Who Heals
+
+Most illness is treated at home by the women of the house, with herbs, broths, poultices and prayers. When that fails, a family calls whoever it can afford and trusts.
+
+- **Physicians** of the Aurelian and Lysandrian schools read the ancient treatises, take the pulse, look at the urine, bleed and purge. In Premia the municipal pharmacopoeias fix the price of their remedies (Compendium, chapter 07); in Linia they dissect bodies by law, and the people distrust them for it. Valtrium has one physician, paid by the council, who also serves as the town's barber.
+- **Priests of the river** treat the sick of Per-Senu with water from the sacred stretch, prayer, and a diet that the temple prescribes. They also set bones well.
+- **Wise women and herbalists** are found everywhere, and are the only healers most villages have. At Bir Sabiq the herbalist of the oasis is also the midwife and knows the plants of the uplands.
+- **Shamans** of Sinnsiara heal at Dún Lorcáin by asking the ancestors what offence caused the sickness; they also lance boils and set limbs.
+- **Druids** of Dimilalica heal with plants in the forests of Ashania and in Premia.
+- **Alchemists** sell remedies that work, sometimes, and cost a great deal; some of them are true alchemy (Compendium, chapter 06), most are not.
+- **Barbers** pull teeth, bleed, shave and dress wounds in every town.
+
+## Childbirth
+
+Children are born at home, with a midwife and the women of the family; men are kept out. Every people has its protections: an Aurelian mother holds a key, a Naharim mother sits on birth bricks painted with the river god, an Aridonian mother has a branch of the family tree over the bed, an Orethian mother has iron under the bed, a Thalassian mother hears the sea through an open door. Many women die in childbirth, and every family knows it.
+
+## Madness
+
+The mad are kept at home by their families or, if they are dangerous, chained. Each people reads madness in its own way: the Aurelians as a sickness of the humours, the Aridonians as a lost shadow, the Naharim as a punishment of the river, the Orethians as a voice of the ancestors, the Thalassians as the sea speaking. At Caladir the line between the mad and the listener is thin, and the village knows it.
+
+## Plague
+
+When plague comes to a port, the authorities close the harbour, burn the clothes of the dead, and send the sick to the quarantine quarter. The rich leave for the countryside; the poor stay. In Halmyra the plague of thirty years ago is still remembered by the empty houses at the top of the rope walk, which nobody will buy. Every people blames another, and in plague years strangers are beaten in the street.
+
 # 12. Manners
 
-## Hospitality and Inns
+How people meet, receive guests, give gifts and take offence. The words of greeting and the forms of address are in Tongues and Names.
 
-Each culture has its rules for the stranger. Among the Aridonians, salt and bread offered to a guest put him under the clan's protection for three days; among the Orethians the guest who refuses the second cup offends the house; among the Naharim whoever eats at the same table for seven days becomes a water brother. Aurelian roads have posting stations every day's journey, run by the state; Aridonian tracks have fortified caravanserais, run by the clans; the ports have inns for every nation, where sailors find their language, their food and their informers. Harbour taverns are where crews are signed on, nautical charts sold, deals struck and news bought.
+## Meeting and Leaving
+
+Every people greets with the body before it speaks.
+
+- **Aurelians** clasp right forearms between equals, and an inferior bows his head and waits to be spoken to. A client kisses his patron's hand on great occasions.
+- **Aridonians** put the right hand on the heart, and men who know each other kiss on both cheeks. Men do not touch women outside the family; a stranger who offers his hand to an Aridonian woman has made an enemy of her brothers.
+- **Naharim** raise both palms towards the other person, as they do towards the river. Before a priest or a noble they kneel.
+- **Lysandrians** shake hands, slap shoulders and start arguing before they have finished greeting.
+- **Orethians** grip the other's wrist and look him in the eye; a man who looks away is suspected. Before a chief they touch their own torc.
+- **Thalassians** touch their forehead and then their chest, "head and heart", and among sailors they bump fists.
+
+Leaving is as important as arriving. An Aridonian guest asks permission to go three times before the host grants it; an Orethian guest leaves only after the last horn; a Lysandrian leaves when he has won the argument, or when he has lost it.
+
+## Hospitality
+
+Each culture has its rules for the stranger. Among the Aridonians, salt and bread offered to a guest put him under the clan's protection for three days; among the Orethians the guest who refuses the second cup offends the house; among the Naharim whoever eats at the same table for seven days becomes a water brother.
+
+Inns and caravanserais are in chapter 14, On the Road and at Sea.
+
+## Gifts
+
+Every visit needs a gift, and every gift needs a return. Aurelians give food, wine and silver, and keep accounts of what they have received; Aridonians give perfume, cloth and horses, and a gift that is admired must be offered to the guest who admires it; Naharim give grain, beer and small figures of the gods; Lysandrians give books, instruments and wine; Orethians give weapons, brooches and cattle, and a gift of a sword binds two families; Thalassians give pearls, shells and fish.
+
+A gift that cannot be returned is an insult or a claim: it makes the receiver a debtor. Wise families accept great gifts only from those to whom they are ready to owe something.
+
+## Bargaining
+
+In every market prices are argued, and to pay the first price asked is the mark of a fool or a lord. Aridonian traders bargain slowly, with coffee of date pits and long silences; Lysandrians bargain fast and loud and enjoy it; Aurelian shopkeepers in the towns post prices for bread and oil, by law, and bargain over everything else. At Dún Lorcáin the value of cattle is fixed by custom, and to bargain over it is shameful. At Caladir fish is not sold inside the village: it is shared, and the surplus is sold to the boats from the larger islands.
+
+## Honour and Insult
+
+Every people knows how to wound another without a weapon.
+
+| People | The worst insults |
+| ------------- | ------------------------------------------ |
+| Aurelians | To call a man a slave, or the son of a slave; to forget the name of his father; to sit in his place at table |
+| Aridonians | To touch his beard, step on his shadow, or refuse his water; to say "your grandfather has no tree" |
+| Naharim | To spit in the river; to call a family "dry", that is, without descendants |
+| Lysandrians | To call a man a liar who has not been caught; to vote with his enemies after eating at his table |
+| Orethians | To question a man's genealogy; to touch his torc; to take the champion's portion |
+| Thalassians | To cut a net; to mention a drowned man's name while he is still unburied; to whistle on a boat |
+
+An insult in public must be answered. Aurelians go to court; Aridonians to the council of chiefs, or to the knife; Lysandrians to the assembly, or to satirical verse; Orethians to the duel; Naharim to the priests; Thalassians to the council of captains.
+
+## A Stranger's Mistakes
+
+- He praises an Aridonian's horse, and then refuses it.
+- He refuses the second horn of mead at Dún Lorcáin.
+- He sits in the atrium of a house in Valtrium before the master invites him.
+- He pays for a guest's wine in Halmyra before the guest has had a chance to.
+- He crosses the dam of Per-Senu during the hour of the sluice.
+- He whistles on a boat at Caladir.
 
 # 13. Work and Money
+
+How people earn their living, what they are paid in, and what things cost.
+
+## What Every Child Learns
+
+Most children of the Marethar learn their parents' work. The peasant's son follows the plough at eight; the fisherman's daughter mends nets at six; the craftsman's child sweeps the workshop at seven and is bound as an apprentice at twelve, with a written contract in Aurelian and Lysandrian towns and a handshake elsewhere. Apprenticeship lasts five to seven years, without pay, with food, a bed and blows.
+
+Work is divided by sex, but less than strangers think. Women spin and weave everywhere, brew in Doria, keep shops in Halmyra, own herds at Dún Lorcáin, own houses and shrines in the Thalassian islands (Compendium, chapter 03), and in Bir Sabiq own the tent and everything in it.
+
+## Workshops and Guilds
+
+Every trade in a town has its street and, in the larger towns, its guild. The great guilds of the Marethar (Compendium, chapter 08) are powers of the sea; the small guilds of a town are clubs of neighbours who fix prices, bury their dead, feast on their patron's day and keep strangers out. In Valtrium the coppersmiths and the fullers have guilds; in Halmyra the rope makers, the caulkers, the porters and the fishmongers each have one, and they fight each other in the street during elections. At Dún Lorcáin the smith answers to the Brotherhood of Craftsmen of Tir Ardain, and his secrets are his own.
+
+## Markets
+
+The town market is held every eight or nine days; the great fairs once a year (Compendium, chapter 07). A market day in Valtrium fills the forum with peasants selling oil, cheese, wool and pigs, with pedlars, tooth-pullers, letter writers and the official who checks the weights. Cheating on weights is punished by breaking the scale in public and fining the trader.
+
+In Per-Senu the market is held on the dam, and barley is the measure of every price. In Bir Sabiq it comes in with the caravans and lasts as long as they stay. In Halmyra there is a market every day and a different one at every hour.
+
+## Money in the Hand
+
+Most people handle copper, sometimes silver, almost never gold. A labourer is paid in copper by the day and spends it the same evening; a craftsman keeps a few silver coins in a pot under the floor; a merchant carries bills of exchange (Compendium, chapter 07) and as little coin as he can.
+
+Coins are weighed, bitten, rung on stone and compared with the table of the money changers of Meshdad. Clipped coins are refused; foreign coins are accepted at a discount. In Valtrium people pay in Linian sesterces and grumble about Premian denarii; in Halmyra every coin of the sea passes through the money changers on the porch; in Bir Sabiq copper cobalts pass in the market and gold is worn as jewellery; at Dún Lorcáin cattle are the true money, and coin is for buying iron and paying mercenaries; at Caladir coin is rare, and debts are paid in fish, sponges and work.
+
+## Debt
+
+Everyone owes someone. Peasants borrow seed against the harvest; craftsmen borrow tools against their work; nobles borrow against their lands; sovereigns borrow from the houses of Allasia. Interest is high and debt is long: a debt is inherited, and a family can carry the debts of a grandfather. In Linia an unpaid debt can make the debtor a slave; among the Aridonians it brings bondage until it is paid (Compendium, chapter 03); in the League it brings the confiscation of goods and loss of citizenship.
+
+The moneylender of a town is feared, flattered and needed. In Valtrium he is a member of the council; in Per-Senu he is the temple; in Halmyra there are dozens, and the honest ones post their rates on the porch.
 
 ## The Cost of Things
 
 Indicative prices in a Marethar port, in Aurelian silver coins ("denarii"). Inland, sea goods cost more and land goods less; in time of war or bad flood everything doubles.
 
 | Good or service | Price |
-| ------------------------ | ------------------------- |
+| -------------------------- | ------------------------- |
 | Bread for a day | 1/4 denarius |
 | Hot meal in a tavern | 1/2 denarius |
 | Night in a harbour inn | 1 denarius |
 | Day wage of a labourer | 1 denarius |
 | Day wage of a skilled craftsman | 2-3 denarii |
+| Room in a town house, by the moon | 5-10 denarii |
+| Pair of shoes | 3 denarii |
+| Jar of olive oil for a family, by the moon | 2 denarii |
+| Jar of ordinary wine | 1 denarius |
+| Goat | 8 denarii |
+| Milk cow | 40 denarii |
+| Camel | 120 denarii |
+| Visit of a physician | 2-5 denarii |
+| A scribe's letter | 1/2 denarius |
+| Wool cloak | 12 denarii |
 | Monthly pay of a mercenary | 30-50 denarii |
 | Matchlock arquebus | 60 denarii |
 | Wheellock weapon | 300 denarii and more |
@@ -525,86 +691,451 @@ Indicative prices in a Marethar port, in Aurelian silver coins ("denarii"). Inla
 
 # 14. On the Road and at Sea
 
-Roads, speeds and stages are in the Portolan.
+What a journey is like for those who make it. Roads, speeds, distances and stages are in the Portolan.
 
 ## Travel
 
-People travel by sea when they can, by land when they must. Aurelian roads, paved and straight, join the cities of Linia, Premia and Ashania; elsewhere the roads are caravan tracks, mountain mule paths, embankments along the rivers. Speeds, distances and stages are in the Portolan.
+People travel by sea when they can, by land when they must. Aurelian roads, paved and straight, join the cities of Linia, Premia and Ashania; elsewhere the roads are caravan tracks, mountain mule paths, embankments along the rivers.
+
+Most people never travel more than a day or two from home. Those who do are merchants, soldiers, sailors, pilgrims, couriers, students, exiles, and brides going to their husband's house. A journey is planned with care, begun on a lucky day (never under a full red moon), and ended with a sacrifice or a feast. Before leaving, travellers make their wills.
+
+## Inns and Caravanserais
+
+Aurelian roads have posting stations every day's journey, run by the state; Aridonian tracks have fortified caravanserais, run by the clans; the ports have inns for every nation, where sailors find their language, their food and their informers. Harbour taverns are where crews are signed on, nautical charts sold, deals struck and news bought.
+
+A posting station on the road from Valtrium to the coast has a courtyard, a stable, a kitchen, a common room where travellers sleep on straw, and two private rooms for officials and those who pay. Couriers of the state change horses there and have the right to the best bed. The innkeeper is often a former soldier and always an informer.
+
+A caravanserai of the Aridonian tracks is a square fortress with one gate, closed at night, a well in the middle, stables around the court and rooms above. Merchants unload their goods in the court and sleep next to them. The clan that owns it guarantees the safety of its guests, and a robbery inside the walls is avenged as if it were done to the clan.
+
+In the north there are no inns: travellers ask hospitality at the hillforts, and at Dún Lorcáin any stranger who comes in peace is fed in the hall for three nights.
+
+## Papers and Tolls
+
+A traveller carries letters: a letter of introduction from someone known, a safe-conduct from a ruler, a bill of exchange from a house, a licence for the goods he carries. Customs officers at ports and bridges search baggage, tax goods and take bribes (Compendium, chapter 07). Dajilia makes every caravan swear an oath at the border; the League asks every captain for the seal of the Corporation of Shipbuilders. A traveller without papers is a spy until he proves otherwise.
+
+## Dangers on Land
+
+Bandits on the mountain roads, deserters after every war, wolves in the north, thirst in the Qadmath, floods on the Dor, snow on the passes of Tir Ardain, fevers in the marshes. Travellers go in company, and merchants hire guards. A lone traveller is either poor, mad or on a mission.
+
+## Life Aboard
+
+A **galley** is fast, crowded and wet. Rowers sit three to a bench, chained if they are slaves or convicts, free if they are paid; they sleep at their oars and eat ship's biscuit, beans and watered wine. The smell of a war galley carries far downwind, and sailors say they can smell a Linian fleet before they see it. Galleys hug the coast and spend the nights in harbour or on beaches.
+
+A **carrack** is slow, high and roomy. Its crew sleeps on deck or in the hold among the cargo; passengers rent a space on deck marked with chalk, or a cabin in the stern castle if they are rich. Meals are cooked on a firebox of bricks and sand on deck, when the sea allows. Passengers bring their own food, bedding and chamber pot. A crossing from Dor to Fahya takes thirty to forty days (Portolan, chapter 03), and the passengers are sick of each other by the tenth.
+
+Every ship has its rules: no whistling, no cutting hair or nails at sea, no women aboard on some ships and women captains on others, a coin under the mast, a name never changed. Every crew has its saint, its god or its spirit, and every ship its rat-catcher.
+
+## Letters and News
+
+Letters travel with couriers, ships and caravans (Compendium, chapter 07). A private letter is given to a traveller who is going the right way, with a small payment and a promise; it arrives in moons, if it arrives. Merchants send the same letter by three routes. Letters are read aloud to those who cannot read, by scribes in the market or by the priest. At Caladir the arrival of a letter is an event, and the whole village listens to it.
+
+## Leaving the Six Places
+
+- From **Valtrium** the town's sons join the armies of Linia, to the schools of Marnorum, or to the coast to look for work; few come back.
+- From **Per-Senu** the river barges take grain down to Hesuar and bring back pottery and news; the young men go with them once, and the village waits to see whether they return.
+- From **Bir Sabiq** the caravans go out every dry season towards Nabad and the coast, and the clan's young men go with them to learn the trade.
+- From **Halmyra** everyone leaves and everyone comes back, except those the sea keeps.
+- From **Dún Lorcáin** the young men go to the Iron Fair to sign on with the free companies (Compendium, chapter 03), and come back with scars, coin and foreign songs.
+- From **Caladir** the boats go to the larger islands to sell sponges and fish; the girls go once, at the Saffron Gathering, and some of them marry there.
 
 # 15. Through a Life
 
-## Birth and Childhood
+From birth to the grave: the stages every person passes, and how each people marks them.
+
+## Birth
 
 A child of the Marethar belongs first to its community and then to its parents. The Aurelians present it to the head of the family, who acknowledges it by lifting it up; the Aridonians name it under a tree of the sacred wood; the Naharim bathe it in the river in its first month; the Orethians write its name into the genealogy of the house; the Lysandrians register it in the books of the city; the Thalassians take it out in a boat before it can walk. Child mortality is high everywhere, and many families wait for the first year before giving the final name.
 
 Education depends on birth. The children of nobles and merchants learn to read, to count and to speak in public; many attend the academies. Craftsmen's children learn the trade in the workshop from the age of seven. Peasants' children work in the fields. In Tir Ardain everyone learns arms; in Premia and in the cities of the League the city schools teach reading to craftsmen's children too.
 
+## Growing Up
+
+Children play in the street, the field and the water, and work as soon as they can. Toys are of clay, wood and rags: dolls, tops, knucklebones, small boats. Children of Valtrium play at war with wooden swords and at law courts with a stool for the judge; children of Per-Senu swim the channels and catch frogs; children of Bir Sabiq race young camels; children of Halmyra steal from the fish market; children of Dún Lorcáin herd calves and fight; children of Caladir dive.
+
+Children are beaten by parents and teachers in every culture, and nobody thinks this strange. They are also loved, and every people has its lullabies, its stories of monsters, and its charms against the evil eye.
+
 ## Learning
 
 Reading is a privilege. Priests, scribes, nobles, merchants and, in Premia and the cities of the League, some of the craftsmen can read. The academies, the University of Fahya, the College of Preiacoria and the Academy of Nabad, train the elites of the whole Marethar. Printing, recent and controlled, has multiplied books but not readers.
+
+## Coming of Age
+
+Every people marks the day a child becomes an adult, and every people makes it hurt a little.
+
+- **Aurelian** boys put on the belt of the free man at fifteen or sixteen, in a ceremony at the family shrine; from that day their word is valid in court (chapter 10). Girls come of age at their marriage.
+- **Aridonian** youths pass the night of the Clay Lion: they hold the image of courage all night without letting it fall, while the clan sings around them (Compendium, chapter 03). At Bir Sabiq the night is held in the grove, at the end of the dry season, for all the youths of the year together.
+- **Naharim** youths are taken to the river at the first flood after their twelfth year, and the priest marks their name on the dam beside the mark of the flood. At Per-Senu a boy whose name was cut in a year of high flood is thought lucky.
+- **Lysandrian** youths are registered as citizens at eighteen, if their fathers are citizens, and swear the oath of their city in the assembly. Those who are not citizens have no ceremony at all, and Halmyra is full of them.
+- **Orethian** youths receive arms from their father or their foster father and take a bronze torc after their first raid or their first battle (Compendium, chapter 03). Girls who learn arms receive them in the same way.
+- **Thalassian** youths dive for the first time to the bottom of the bay and bring up a stone, which they keep all their lives. At Caladir the stone is put in their grave or tied to their funeral oar.
+
+## Old Age
+
+Few people live past sixty, but those who do are respected, and listened to more than they are obeyed. Old men sit on the benches of the forum at Valtrium, on the dam at Per-Senu, under the trees at Bir Sabiq, on the quays of Halmyra, by the fire at Dún Lorcáin and under the plane tree at Caladir, and judge everyone who passes. Old women hold the genealogies, the recipes, the remedies and the secrets of the family.
+
+The old are kept by their children. A family that does not feed its old is shamed in every culture; an old man without children depends on the temple, the guild or the charity of his neighbours. Among the Orethians an old warrior who can no longer fight may choose to go to the mountain in winter, and the clan does not stop him.
+
+## The Dead
+
+The beliefs about the dead belong to the Compendium (chapter 03); this section is about what the living do.
+
+### Aurelians
+
+Aurelians burn their dead and keep the ashes in urns, in family tombs along the roads outside the city. Noble families keep the wax masks of their ancestors at home and carry them in procession at funerals, worn by actors who walk like the dead. Hired mourners wail, a speech is given in the forum, and the family wears dark clothes for a year. At Valtrium the road to the coast is lined with the tombs of the old families, and passers-by read the names aloud.
+
+### Aridonians
+
+The Aridonian dead are buried quickly, within the day, wrapped in seamless linen. Families plant a tree on the grave, or choose one already growing, and from then on that tree bears the name of the dead. The women of the family wail for three days and do not cook; neighbours bring food. At Bir Sabiq the grove holds the trees of more than twenty generations, and children are taught the names of the oldest.
+
+### Naharim
+
+The Naharim dead are entrusted to the river: the bodies are prepared, wrapped in linen and laid in reed boats that the current carries towards the delta. Noble families have tombs cut into the cliffs above the Dor, decorated with scenes from the life of the dead. At Per-Senu the keeper of the dam opens the sluice for each funeral boat, and the whole village walks along the bank until the boat passes the bend.
+
+### Lysandrians
+
+The Lysandrians bury their dead in necropolises outside the walls, with a stele bearing the name, the city and, for sailors, the ship. Those who died at sea have an empty stele on the shore. Every year, on the day of shipwrecks, families throw garlands of flowers into the sea for Thalassos. In Halmyra the funeral is followed by a banquet at which the dead man's debts are read aloud and divided among the heirs.
+
+### Orethians
+
+The Orethian dead are laid in the hollows of the mountain, dressed in their weapons and torcs, and their names are added to the clan genealogy. Chiefs rest under mounds of earth and stone, with their chariot, their weapons and their feasting cups. The funeral feast lasts three nights, and the bard sings the life of the dead on the last. Whoever dies far from the mountain without his bones coming home has "left the rock", and families pay great sums to bring bones back from distant wars.
+
+### Thalassians
+
+The Thalassians give their dead to the sea. On a wooden oar they carve, in the ancient linear script of the palaces, the name of the dead, the ship and the unpaid debts; the oar goes with the body, or replaces it if the body is lost. The priestly families instead lay their dead in tholos tombs dug into the hills, with jars, seals and double axes. At Caladir the oars of the year's dead are kept in the shrine on the headland until the double-moon night.
 
 # 16. Feasts and Pastimes
 
 How each people keeps its feasts and spends its free time. The feasts of the faiths, with their dates, are in the Compendium, chapter 05.
 
-## Aurelians
+## What a Feast Is Like
 
-### Feasts
+A feast day stops work, opens the temples, fills the streets and empties the larders. Every feast has the same parts, in different orders: a procession or a rite, a sacrifice or an offering, a meal larger than usual, music, games, drink, and a quarrel at the end. The poor eat meat; the rich show their wealth by paying for the meat of the poor. Many a marriage is arranged at a feast, and many a feud begins at one.
+
+## The Six Places on Their Great Day
+
+- **Valtrium** keeps the Feast of Lustration with the full rite: the priests of Pulbium walk the wall with the Lustral Staff, the young men run through the forum with leather thongs, and the town council pays for a pig roast in the forum. Girls who want children stand in the path of the runners.
+- **Per-Senu** keeps the Feast of the Flood on the dam. When the messenger from Hesuar announces that the flood has reached the great dam, the village lights lamps all along the bank, the keeper opens the sluice, and the beer that has been brewing for a moon is opened.
+- **Bir Sabiq** keeps the Desert Solstice when the clans are in, with fires around the grove, horse races on the sand, and the marriages of the year announced at dawn.
+- **Halmyra** keeps the Sea Feasts better than anywhere: regattas in the harbour, races of rowers between the guilds, and the yearly fight between the rope makers and the caulkers, which the assembly forbids every year.
+- **Dún Lorcáin** keeps the Night of Thresholds: the herds come down, the fire on the hillfort is seen from three valleys, the empty places at table are laid, and the bard sings until morning.
+- **Caladir** keeps the Feast of the Waves: the boats are painted, the shrine is decked with seaweed and flowers, and the young men race to the islet in the bay and back.
+
+## Games and Gambling
+
+Everyone gambles. Dice are the universal game, played on barrels in Halmyra, on the ground at Dún Lorcáin, in the back rooms of the bath house at Valtrium, and on tables of inlaid wood in the palaces of Allasia. Knucklebones, games of counters on boards scratched into stone, cockfights, wagers on races and on the outcome of trials: every town has them, and every law forbids some of them. Aridonians of the Sect play a board game of trees and wells, without dice, because the Sect forbids chance; Naharim play river chess (below).
+
+## Music
+
+Every people sings at work, at feasts and at funerals. Aurelians play the lyre, the double pipe and the water organ in the theatres; Aridonians the lute, the reed flute and the frame drum; Naharim the harp and the sistrum; Lysandrians the lyre and the pipes; Orethians the harp, the horn and the war pipes; Thalassians the conch, the lyre and the water drum. Songs travel with sailors, and a song from Tir Ardain can be heard in a tavern of Allasia with words in three languages.
+
+## Theatre and Tales
+
+Aurelian towns have a theatre of stone; Valtrium has a small one, used for comedies on feast days and for assemblies of the citizens. Lysandrian street theatre mocks the powerful, and its actors are sometimes beaten afterwards. In the countryside and the oases, the storyteller is the theatre: he comes with the caravan or the season, sits in the square or in the tent, and tells the same stories in a new way.
+
+## By People
+
+### Aurelians
+
+#### Feasts
 
 Aurelian feasts follow the civic calendar of Pulbium. The **Feast of Lustration** opens the spring: priests walk the bounds of the city with the Lustral Staff, purifying walls, gates and wells; young men run naked through the streets striking passers-by with leather thongs, because the blow brings fertility. The **Day of the Divine Births**, in midwinter, celebrates the birth of the gods of Ralertis: households exchange gifts, slaves sit at table with their masters, the courts fall silent. The **Imperial Feasts** celebrate the army's victories in Linia; the **Rites of Foundation** accompany every new city, bridge or aqueduct, with a furrow drawn by a bronze plough.
 
-### Pastimes
+#### Pastimes
 
 Theatre, baths, chariot races, gladiatorial fights in Linia, public philosophical disputes in Premia, hunts in the forests of Ashania. Educated Aurelians write letters, a great many letters, and publish them.
 
-## Aridonians
+### Aridonians
 
-### Feasts
+#### Feasts
 
 The **Desert Solstice** gathers the clans around great fires on the longest night of the year: alliances are renewed, disputes settled, marriages arranged. The **Rites of Water** are held at the first rains, dancing under the falling water. The **Harvest Feasts** close the farming year in the oases. The **Ceremonies of Sand** mark the passages of life: birth, coming of age, marriage, death. At the centre of the ceremony is the Clay Lion, an image of courage, which the young person must hold all night without letting it fall.
 
-## Naharim
+### Naharim
 
-### Feasts
+#### Feasts
 
 The great Naharim feasts follow the river. At the **Feast of the Flood** people await the water with night songs along the banks; when the flood reaches the Hesuar dam, the priests cut the mark of the year and the city bursts into a week of banquets. At the **Feast of the Low Water** rites of purification are held in the shallows and the river's pardon is asked for the offences of the year. On forbidden days people work in silence, cover the mirrors and do not speak the names of the dead.
 
-### Pastimes
+#### Pastimes
 
 The Naharim play a kind of river chess, with pieces of painted wood on a board crossed by a "river": the rules change according to the tide declared at the start of the game. They love harp music, circle dances and the tales of the potters, who, the villagers say, paint the village's dreams on their jars.
 
-## Lysandrians
+### Lysandrians
 
-### Feasts
+#### Feasts
 
 The **Sea Feasts** celebrate the launching of ships and the return of fleets, with regattas between cities. **Elections and Assemblies** are feasts in themselves: votes are cast in the square, among stalls and wine sellers, and in the evening the winners give a banquet for the losers, who eat it while planning their revenge. Every year, on the day of the Pact, the representatives of the League cities renew the common oath at Lurocedina.
 
-### Pastimes
+#### Pastimes
 
 Street theatre, satirical comedies against the powerful, public games of rhetoric in which two speakers defend opposite theses in turn and the audience votes. Rhetoric is a sport, and its champions are as famous as admirals.
 
-## Orethians
+### Orethians
 
-### Feasts
+#### Feasts
 
 The Orethian year begins at the start of winter, with the **Night of Thresholds**: the herds come down from the high pastures, great fires are lit on the hillforts, and the dead, the Orethians hold, draw close to the living. Families leave an empty place at the table and doors open; the shamans of Sinnsiara listen to the ancestors in the hollows. In spring the **Feast of Fires** sends the herds to the high pastures, driving them between two bonfires. The **Mining Feasts** honour the dead of the mines with offerings of iron and mead. On the **Day of Genealogy**, once a generation, each clan recites its descent back to Ardan before the shamans: a mistake costs honour, an omission may cost a title.
 
-### Pastimes
+#### Pastimes
 
 Archery, horse races, weight throwing, wrestling, endurance contests in the mountains, board games with bone pieces. The Orethians sing a great deal, in chorus and in parts, and their mining and drinking songs are heard in the taverns of every port. To listen to a bard for a whole night is the greatest pleasure.
 
-## Thalassians
+### Thalassians
 
-### Feasts
+#### Feasts
 
 The **Feast of the Waves** opens the sailing season, with regattas and banquets on the beach. The **Merchants' Day** celebrates the treaties and trading successes of the year, with processions of the corporations in Allasia. The **Saffron Gathering**, in autumn, takes the girls up the hills of the islands and ends with dances in the palace courtyards. The **bull games** are held at the start of summer. On double-moon nights the funeral oars of the year's dead are given to the sea, and the priestesses climb to the peak shrines to light fires that can be seen from one island to the next.
 
-### Pastimes
+#### Pastimes
 
 Tavern tales to the sound of conches, lyres and water drums, swimming and diving contests, dice games on barrels, boxing. Thalassian children swim before they walk.
 
-# 17. Love and the Household
+# 17. Public Life
+
+How ordinary people meet the powers that rule them: in the square, at the assembly, in court, at the gallows, and through the news. Laws, courts and punishments are in the Compendium, chapter 03; governments in chapter 04.
+
+## The Square
+
+Every town has a place where people gather and power shows itself: the forum of Valtrium with its portico and its tribunal, the dam of Per-Senu, the well of the grove at Bir Sabiq, the assembly porch of Halmyra, the hall of Dún Lorcáin, the plane tree of Caladir. There laws are read, sentences announced, markets held, auctions called, deaths and marriages proclaimed. A person who does not go to the square for a phase of the moon has missed half of what happened.
+
+## Assemblies and Votes
+
+Only some of the Marethar votes. Lysandrian citizens vote in their city assemblies, by show of hands or by pebbles in urns; elections are feasts, among stalls and wine sellers (chapter 16), and in Halmyra the guilds march to the porch with their banners and their clubs. Votes are bought openly; the buyer who does not pay is never trusted again.
+
+Aurelian citizens vote for the magistrates of their town; at Valtrium the council is elected by the landowners, and the rest of the town watches, cheers, and is paid in bread. Aridonian clans decide in councils of chiefs, where only men speak and the old speak first; at Bir Sabiq the council meets in the grove. Naharim villages do not vote: the priests and the keeper decide. Orethian clans gather in the hall, where every free warrior may speak and the chief decides; at Dún Lorcáin a warrior who disagrees with the chief may say so once, standing, and then must obey or leave. Thalassian villages are ruled by the council of boat captains, and Caladir has six captains, who are also the village's six families.
+
+## Courts as People Meet Them
+
+Most people go to court only as witnesses, and dread it. Courts are slow, expensive and partial. An Aurelian trial at Valtrium is held in the forum before a magistrate, with advocates who speak for hours and a crowd that applauds; the poor have no advocate and lose. A Naharim dispute is heard by the priest at the shrine of the dam, and settled by an oath on the river. An Aridonian dispute at Bir Sabiq is heard by the council of chiefs, which prefers reconciliation to judgement and payment to punishment. In Halmyra the city court sits every day, and professional witnesses wait outside to be hired. At Dún Lorcáin the chief judges in the hall, and his judgement is final until a stronger man disputes it. At Caladir the captains judge on the beach.
+
+## Punishment in Public
+
+Punishment is a spectacle. Floggings are done in the square, branding at the gate, executions outside the walls before a crowd. In Valtrium the names of traitors are chiselled off the stones of the forum while the town watches. In Per-Senu the guilty are cut off from the village water, and the whole village turns its back as he leaves. At Dún Lorcáin the name of the guilty is struck from the genealogy in the hall, and the bard does not sing it again. At Caladir he is left on a rock with a nameless oar (Compendium, chapter 03), and the boats do not look back.
+
+## News
+
+News travels with people. Town criers read the decisions of the council in the forum; temple heralds announce the feasts; couriers bring the decrees of governments; sailors bring everything else. Merchants write news into their letters and sell it to each other.
+
+Printed sheets exist, but only with the licence of an academy or a temple (Compendium, chapter 07): they carry decrees, feast calendars, prices and the tables of the money changers. Clandestine sheets carry satires, prophecies and scandal, and are posted at night on the doors of Halmyra. In Valtrium the council posts a printed calendar of market days on the temple door; nobody else in town has ever seen a printed page.
+
+## Soldiers, Tax Collectors and Officials
+
+The state appears in ordinary life in three shapes. The **tax collector** comes after the harvest, with a scribe and two soldiers; at Per-Senu the temple collects the grain for the water; at Bir Sabiq the toll is paid by the caravans, not by the oasis. The **soldier** comes in time of war to recruit, requisition and quarter himself in people's houses; towns pay to keep him away. The **official** comes with papers to count people, houses or herds, and everyone lies to him. Most people meet their sovereign only on coins.
+
+## The Watch
+
+Walled towns have a night watch: in Valtrium six old soldiers with lanterns and clubs, paid by the council; in Halmyra a company of the city, armed and bribed; at Dún Lorcáin the warriors take turns at the gate of the ring. The watch arrests drunks, shuts taverns, puts out fires and, for a fee, looks the other way.
+
+# 18. Love and the Household
+
+How people choose each other, marry, live together and part.
+
+## Courtship
+
+Most marriages are arranged, but young people find ways to choose, and every people has its signs.
+
+- In **Valtrium** a young man leaves a garland on the door of the girl he wants; if it is taken in, he may speak to her father. Girls meet young men at the fountain, at feasts and at funerals, which are the best place in town to look at people.
+- In **Per-Senu** couples meet in the fields and on the dam in the evening; a girl who accepts a lotus flower from a boy has made a promise her family must hear about.
+- In **Bir Sabiq** the young see each other at the wells and at the feasts of the clans. A young man sings verses under the tent of the girl's family, without saying her name; her mother answers with a verse of her own.
+- In **Halmyra** young people court openly, in the street and in taverns, and families negotiate afterwards. Love poems are hired from professional poets on the porch.
+- At **Dún Lorcáin** young men compete at the feasts to be seen; a girl who gives a man her brooch to fasten his cloak has chosen him, and he must ask her family before the next feast.
+- At **Caladir** a young man brings a girl's family the first catch of his own boat; if they cook it, he may come again.
 
 ## Marriage
 
 Marriage is almost everywhere an alliance between families more than between persons. The Aurelians seal it with a contract and a banquet, and nobles combine it with adoptions and debts; the Aridonians with an oath before the clan and the keepers of the woods; the Naharim between villages of the upper and lower course, to bind the river; the Orethians after consulting the seers of Dánach and the archives of Sinnsiara; the Lysandrians with a written contract, which can be dissolved; the Thalassians between crews, on the beach, before the sea. Unions between different cultures are frequent in the ports and rare inland, and their children often become interpreters, merchants or spies.
+
+The wedding is a feast of both families, paid by the bride's in some places and by the groom's in others. Dowries are paid in land, coin, cattle, cloth, boats or jewels, and are counted aloud. The bride goes to her husband's house almost everywhere; among the Thalassians the husband often goes to the wife's, because the house passes in the female line (Compendium, chapter 03).
+
+## Married Life
+
+A household is a small economy. The husband answers for it outside, the wife runs it inside, and in practice the stronger character rules both. Quarrels are public: walls are thin, and neighbours take sides. Every people has its proverbs about wives and husbands, most of them unkind and all of them quoted by both sexes.
+
+Wives of sailors in Halmyra and Caladir run the household alone for half the year, and the sea towns are full of competent widows and of men who find on their return that decisions have been made without them.
+
+## Divorce and Widowhood
+
+Lysandrian marriages can be dissolved by contract (Compendium, chapter 03): the dowry goes back with the wife, and the children usually stay with the father. Aurelians divorce by declaration of either spouse, but the noble families avoid it because it breaks alliances. Aridonian husbands may repudiate a wife before the clan, and the wife's family takes her back with her dowry and a grievance. Naharim and Orethians rarely divorce; Thalassians separate by moving out of the house, which usually means the man.
+
+Widows are numerous everywhere. A rich widow is the freest woman in the Marethar, and many refuse to remarry; a poor widow depends on her children, her brothers or the temple. Aridonian custom gives the widow to her husband's brother if she wishes; Orethian custom lets her lead the house until her son comes of age.
+
+## Other Shapes of Household
+
+Not every household is a couple and its children. The Naharim have water brothers and sisters who eat at the same table (Compendium, chapter 03); the Orethians foster their children in other clans; the Lysandrians form families around a workshop or a ship; the Thalassians count the crew as kin. Two unmarried sisters, an old soldier and his servant, two widows who share a house, a priest and the orphans he raises: every town has such households, and the neighbours accept them as long as they pay their debts.
+
+## Desire
+
+Desire is spoken of more freely in the ports than inland, and more freely by the Lysandrians and the Thalassians than by anyone else. Every people has its rules about who may love whom, and every people breaks them. Love between men or between women is a matter of gossip in Halmyra, of poetry in the palaces of Allasia, of silence in Valtrium, and of the family's honour in Bir Sabiq. Prostitution is legal and taxed in the Aurelian and Lysandrian ports, tolerated elsewhere, and absent from the hillforts. Love charms are sold in every market, and the alchemists of Meshdad sell some that work.
+
+# 19. How It Feels
+
+What makes people of the Marethar comfortable, what frightens them, and what a good day is like in each of the six places.
+
+## Comfort
+
+Comfort is warmth in winter and shade in summer, a full belly, a dry bed, company, and no debts falling due. It is also certainty: a granary with grain in it, a family tree with names on it, a good name in the street. Almost everyone lives close to the edge of hunger or debt, and what they call happiness is mostly a season when nothing goes wrong.
+
+People take pleasure in small things and talk about them: the first wine of the year, a hot bath, a new cloak, a good story, a child's first word, a quarrel won, an enemy's misfortune.
+
+## Fear
+
+Everyone fears the same few things: hunger, plague, war, the sea, debt, and the loss of a name. Each people adds its own. The Aurelians fear disgrace and the erasure of their names; the Aridonians fear the loss of their shadow and the death of their trees; the Naharim fear a mute flood; the Lysandrians fear bankruptcy and the vote that goes against them; the Orethians fear dying far from the rock; the Thalassians fear a death the sea does not take.
+
+Under the ordinary fears lies an older one, rarely spoken: that the dead are not quiet. People of every culture tell of voices under the trees, oars that come back, names heard in the hollows of the mountain. Few believe all of it, and nobody is willing to say that none of it is true.
+
+## A Good Day in Valtrium
+
+A cool morning after rain. The magistrate's case is postponed, so there is no need to go to the forum early. The olive harvest has been good. At the baths in the afternoon a neighbour pays for the oil and says something unkind about a rival family that everyone enjoys. Dinner is pork, because a cousin has sent a pig, and the wine is the new wine. In the evening the bell rings the closing of the gates, and everyone who matters is inside.
+
+## A Good Day in Per-Senu
+
+The flood came on time and high, but not too high. The mark of the year is cut, and it is a good number. The fields are black and wet, the channels full, the beer ready. The keeper of the dam has said that the sluice will be opened at night, so the morning is free. The children catch fish in the shallows, and in the evening the whole village eats on the roofs, looking at the water.
+
+## A Good Day in Bir Sabiq
+
+The clans are in, and the well of the family has water. A caravan has arrived from Nabad with cloth and news, and one of the merchants is an old friend. The heat breaks early. After the evening prayer the full white moon rises, there is lamb, and an old man tells the story of the clan's founder, with a new detail nobody has heard before.
+
+## A Good Day in Halmyra
+
+A convoy has come in from Allasia without losses. The insurers are drinking, the sailors are paying for everyone, and the price of grain has dropped. The assembly has voted against the faction that everyone dislikes. The fish is fresh, the wine is cheap, a satirist has posted a sheet about a corrupt archon, and nobody has been stabbed in the tavern yet.
+
+## A Good Day at Dún Lorcáin
+
+The cattle have come down from the high pastures fat and all of them. A raid on the neighbouring clan has brought back cows and no dead. The smith has finished a sword for the chief's son. In the hall the roast is on the spit, the champion's portion goes to the man everyone agrees deserves it, and the bard sings an old song with the names of the clan's own dead in it.
+
+## A Good Day at Caladir
+
+The sea is flat, the boats go out before first light and come back full. Nobody is missing. A boat from Allasia buys the sponges at a good price and brings a letter for a family whose son is a sailor, and the letter says he is well. In the evening the men drink under the plane tree, the children dive from the rocks, and the listener says nothing at all.
+
+# 20. Index
+
+The main treatment of each subject, by chapter. The six ordinary places are introduced in chapter 1 and appear in almost every chapter after it; each has a good day of its own in chapter 19.
+
+| Subject | Chapter |
+| ------------------------- | ------------ |
+| Afternoon and Evening | 6 |
+| The Aridonian House | 8 |
+| Assemblies and Votes | 17 |
+| The Aurelian House | 8 |
+| Bargaining | 12 |
+| Baths | 7 |
+| Beards | 10 |
+| Beer | 9 |
+| Bills of exchange | 13 |
+| Birth | 15 |
+| Childbirth | 11 |
+| Clocks | 6 |
+| The Closing and the Opening of the Sea | 3 |
+| Coins | 13 |
+| Colour | 5 |
+| Colour and Rank | 10 |
+| Comfort | 19 |
+| Coming of Age | 15 |
+| Cookshops and Taverns | 9 |
+| The Cost of Things | 13 |
+| Courts as People Meet Them | 17 |
+| Courtship | 18 |
+| Customs of Water | 7 |
+| Dangers on Land | 14 |
+| Days That Are Not Ordinary | 6 |
+| The Dead | 15 |
+| Debt | 13 |
+| Desire | 18 |
+| Dirt and Refuse | 5 |
+| Divorce and Widowhood | 18 |
+| Double-Moon Nights | 3 |
+| Double-moon nights | 3 |
+| Dowries | 18 |
+| Drink | 9 |
+| Dyes | 10 |
+| East wind | 2, 4 |
+| Fasting and Forbidden Food | 9 |
+| Fear | 19 |
+| Figures of Speech | 2 |
+| Funerals | 15 |
+| Furniture and Things | 8 |
+| Galleys | 14 |
+| Games and Gambling | 16 |
+| Gifts | 12 |
+| Growing Up | 15 |
+| Hair and Beards | 10 |
+| Honour and Insult | 12 |
+| Hospitality | 12 |
+| Hunger | 9 |
+| Inns and Caravanserais | 14 |
+| Insults | 12 |
+| Latrines | 7 |
+| Learning | 15 |
+| Leaving the Six Places | 14 |
+| Letters and News | 14 |
+| Life Aboard | 14 |
+| Light | 5 |
+| The Lysandrian House | 8 |
+| Madness | 11 |
+| Markets | 13 |
+| Marriage | 18 |
+| Married Life | 18 |
+| Meals | 9 |
+| Medicine | 11 |
+| Meeting and Leaving | 12 |
+| Midday | 6 |
+| Money in the Hand | 13 |
+| Mourning colours | 10 |
+| Music | 16 |
+| The Naharim House | 8 |
+| Neighbours | 8 |
+| News | 17 |
+| Night | 6 |
+| Old Age | 15 |
+| The Orethian House | 8 |
+| Other Shapes of Household | 18 |
+| Paint, Scent and Marks | 10 |
+| Papers and Tolls | 14 |
+| Plague | 11 |
+| Proverbs | 2 |
+| Proverbs Heard Around the Sea | 2 |
+| Punishment in Public | 17 |
+| Reading the Sky | 4 |
+| The Red Moon | 3 |
+| The Sea in the Life of a Port | 4 |
+| Siesta | 6 |
+| Six Ordinary Places | 1 |
+| Sleep | 6 |
+| Small Ills and Great Ones | 11 |
+| Smell | 5 |
+| Soap | 7 |
+| Soldiers, Tax Collectors and Officials | 17 |
+| Sound | 5 |
+| The Square | 17 |
+| Staples | 9 |
+| Storms | 4 |
+| A Stranger's Mistakes | 12 |
+| The Street | 8 |
+| Summer and Winter | 3 |
+| Swimming | 4 |
+| The Table of Each People | 9 |
+| Tattoos | 10 |
+| Taverns | 9, 16 |
+| Telling the Hour | 6 |
+| The Thalassian House | 8 |
+| Theatre and Tales | 16 |
+| Travel | 14 |
+| The Veil | 3 |
+| Veil, the | 3 |
+| Waking | 6 |
+| Washing Clothes | 7 |
+| Washing the Body | 7 |
+| The Watch | 17 |
+| Wells | 7 |
+| What a Feast Is Like | 16 |
+| What a Stranger Gets Wrong | 2 |
+| What Every Child Learns | 13 |
+| What Everyone Shares | 2 |
+| What Everyone Wears | 10 |
+| Where Water Comes From | 7 |
+| The White Moon | 3 |
+| Who Heals | 11 |
+| Widows | 18 |
+| The Winds | 4 |
+| Wine | 9 |
+| Workshops and Guilds | 13 |
