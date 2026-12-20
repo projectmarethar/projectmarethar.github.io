@@ -1,9 +1,9 @@
 ---
 title: "Portraits of the Marethar"
 subtitle: "Sovereigns and notable figures"
-version: 2.20.0
+version: 2.21.0
 date: 2026-12-20
-latest_update: "Portraits, second edition begun: new Introduction (1)."
+latest_update: "Portraits, second edition completed: Courts and Heirs (3)."
 author: Roberto Bisceglie
 lang: en
 ---
@@ -226,45 +226,115 @@ Sovereign and mage, one of the few in the Marethar who truly practise magic. He 
 
 **Seen by others.** The satraps call him "the old lion"; the alchemists of Meshdad call him a client; his people call him "the duke who forgets", and lower their voices.
 
-# 3. Faith and Learning
+# 3. Courts and Heirs
+
+The people closest to each throne: heirs, consorts, ministers, favourites and rivals. The sovereigns themselves are in chapter 2; the offices they hold in the Compendium, chapter 04.
+
+## Linia
+
+**Aemilian.** Nineteen, grandson and heir of Valerian III, a student of law and history at Corvalis. Slight, short-sighted, quick-witted, a good writer and a bad horseman. He has never commanded a soldier and knows that the legions know it. *Power:* none yet, except the name. *Wants:* to finish his studies before he is made heir, which his grandfather will not allow; and, without telling anyone, to read the Popular Prefect's speeches, which he admires. *Fears:* the oath at the Feast of Lustration, and what the legions will ask for it. *Seen by others:* the senate calls him "the student"; his teachers call him the best mind of his year.
+
+**Marcus Ostanius.** About seventy, chamberlain of the palace for forty years, a freedman's grandson who has outlived every enemy. He keeps the emperor's door, his appointments and his secrets, and decides who reaches him. *Wants:* to see Aemilian made heir while Valerian lives, because he knows that the next emperor will choose his own chamberlain. *Fears:* a long illness of the emperor, which would make him the most hated man in Marnorum. *Seen by others:* "the doorkeeper".
+
+## Doria
+
+**Hesqet.** Twenty-two, daughter and heir of Amaret III, trained as a measurer of the flood at Hesuar. Tall, shaved, sharp, impatient with old keepers and loved by the young ones. She has corrected the marks of a keeper in public and been right. *Power:* the respect of the measurers, which is worth more than a title on the river. *Wants:* to be consecrated heir on the dam of Hesuar at the next flood, and to be the one who reads its mark. *Fears:* a mute flood in the year of her consecration, which would be read as a judgement. *Seen by others:* the district nobles call her "the measure", and do not mean it kindly.
+
+## Rashia
+
+**Tahmir ibn Khalid.** About thirty-five, eldest son of Khalid IV, commander of the cavalry of Khaldun. Heavy, silent, a careful soldier who has never lost a siege and never won a friend at court. *Wants:* to be named heir before the march on Dajilia, so that the war is his as well as his father's. *Fears:* his brother, and his brother's friends in the Sect. *Seen by others:* the army calls him "the wall".
+
+**Yusri ibn Khalid.** About twenty-eight, a younger son, raised at Fahya, educated by the judges of the Sect, a fine speaker and a fine poet. *Power:* the Sect's favour and the court's affection. *Wants:* that the war be delayed until his father names an heir, because in war the army chooses. *Fears:* the march itself. *Seen by others:* the Sect calls him "the reader"; the army calls him "the poet", with a shrug.
+
+## The League
+
+**Pheidippa of Lysandria.** About fifty-five, archon of Lysandria, a shipowner's widow who took her husband's seat in the council and kept it by winning three elections in a row. Grey, plain, tireless, the best counter of votes in the League. *Wants:* to stop Lysander's presidency for life at the vote of the opening of the sea, and to be the one who presides after him. *Fears:* that Lurocedina buys the lesser cities before she unites them. *Seen by others:* "the abacus".
+
+## Tir Ardain
+
+**Brónach ní Fhlainn.** About thirty-eight, wife of Cathal I, of a great house of the north coast; she rules the hall at Dungelach when the king rides, which is often, and the great houses bring her their quarrels because she settles them faster. *Wants:* to keep her son out of the war of the three houses. *Fears:* that Dáire will be held by Clann Senáin as a pledge if the war comes. *Seen by others:* "the hall's other king", said quietly.
+
+**Dáire mac Cathail.** Fourteen, son and heir of Cathal I, fostered in Clann Senáin as custom requires. Red-haired like his father, a good rider, a bad singer, fiercely loyal to his foster brothers. *Wants:* his first raid. *Fears:* nothing yet, which worries his mother.
+
+**Faolán of the Long Ford.** About forty, foster brother and champion of Cathal I, a warrior of the mountain companies who fights in the king's place when custom allows it. He speaks his mind to the king in private and never in the hall. *Wants:* to settle the matter of the three houses by a duel with Conla mac Odhráin before the winter gathering. *Fears:* that the king will refuse to let him. *Seen by others:* "the king's other hand".
+
+## Premia
+
+**Lavinia Orsena.** About thirty, secretary of Julia Verus, a freedwoman's daughter educated at the College of Philosophers. She writes the consul's letters, keeps her diary and knows her mind better than the senate does. *Wants:* the agrarian law, which she drafted. *Fears:* that the investigators of the Vello family find something she knows. *Seen by others:* "the consul's pen".
+
+**Appianus Drusenus.** About sixty, leader of the senate, of the oldest patrician family of Preiacoria. Courteous, rich, patient, the enemy of every reform of the last thirty years. *Wants:* a new second consul chosen by the senate within the thirty days, and the agrarian law buried with him. *Fears:* the square, and an investigation that leads back to his friends. *Seen by others:* the square calls him "the old wall"; the senate calls him "the first among us".
+
+## Allasia
+
+**Kydaron Kalyndos.** About twenty-five, grandson of the doge, trained by him to lead House Kalyndos. Handsome, careful, a fine sailor and a better accountant. *Wants:* to be elected to the doge's council before his grandfather dies, so that the house keeps a voice. *Fears:* that the business of the charts is discovered and falls on the house. *Seen by others:* "the doge's shadow".
+
+## Meshdad
+
+**Nadhim and Raniya.** The son and daughter of Farid II. Nadhim, thirty, sits on the council of the bazaar and is his father's man in it. Raniya, twenty, educated, musical and stubborn, is promised to a nobleman of the desert; she has met him twice and does not object to him, but objects to being the price of a peace. *Wants:* Nadhim, his father's plan; Raniya, to be asked. *Fears:* Nadhim, the Arbiter's election; Raniya, the dowry talks, which have stopped twice.
+
+**Haddun ibn Sarraf.** About sixty, the present Arbiter of Savour, president of the Merchants' Guild for two terms. Thin, smiling, exact; he speaks of the sultan with perfect respect and acts as if there were none. *Wants:* a third term at this year's election. *Fears:* the marriage of Raniya, which would unite the two halves of Meshdad under the throne.
+
+## Dajilia
+
+**Jalur.** About forty-five, half-brother of Aram II, commander of the riders of the Heights of Nabad. A rough man, loyal to his brother and to nobody else. *Wants:* to strike the first Rashian column before it reaches the grasslands. *Fears:* that Aram will wait for the oaths and lose the season.
+
+## Ashania
+
+**Elarne and Athor.** The children of Athelor IV and Elara. Elarne, sixteen, raised by her mother among the houses of the hills, already sits in on her mother's negotiations and says nothing in them. Athor, twelve, raised by his father among the knights, wants a sword and has been given a wooden one. Each court is sure the other child will be the problem.
+
+## Hamania
+
+**Kerem.** About forty, nephew of Arslan III, governor of the northern satraps. Patient, courteous, generous with the satraps, careful never to be seen waiting. *Wants:* to be named heir before his uncle forgets who he is. *Fears:* Sahra, who has his uncle's ear.
+
+**Sahra.** About forty-five, physician and alchemist of Meshdad, in the service of Arslan III for ten years. She keeps his book of faces, measures his tremor every morning and works on a remedy for the price of his magic. *Wants:* to find it before the second winter. *Fears:* Kerem, and what happens to her when the duke dies. *Seen by others:* "the duke's memory".
+
+# 4. Faith and Learning
 
 Heads of faiths, schools and orders, and the mages around the thrones. The faiths are in the Compendium, chapter 05; the academies and orders in chapter 08.
 
-**Eshara the Wise.** Mage and counsellor to Prince Aram II of Dajilia, feared throughout the east. She has had a hand in many of the prince's strategic victories, and her knowledge of the arcane arts and of the clans is the principality's true defence. She lives at Nabad, by the springs, and has no pupils.
+**Eshara the Wise.** Mage and counsellor to Prince Aram II of Dajilia, feared throughout the east. She has had a hand in many of the prince's strategic victories, and her knowledge of the arcane arts and of the clans is the principality's true defence. She lives at Nabad, by the springs, and has no pupils. She is about sixty, small, wrapped in grey, with a voice so quiet that the chiefs lean in to hear her. *Power:* her magic, whose price she does not name; the trust of the prince; the fear of the clans. *Wants:* to see the oaths of the clans renewed at the Desert Solstice, and to keep her own strength for the day Rashia marches; she has told the prince she can do one great thing for him, and only one. *Fears:* that the day comes before the oaths. *Seen by others:* the clans call her "the springs' daughter"; the Rashian court calls her "the prince's witch".
 
-**Rukhsana bint Idris al-Fahyi.** Chancellor of the Towers of the Magical University of Fahya, about sixty. She rose through the tower that studies the faiths, and she is one of the few who have seen the breach.
+**Rukhsana bint Idris al-Fahyi.** Chancellor of the Towers of the Magical University of Fahya, about sixty. She rose through the tower that studies the faiths, and she is one of the few who have seen the breach. Tall, stern, sleepless, she governs the University as a fortress and its masters as a garrison. *Power:* the Towers, their secrets and their licence to print; the sealing of the breach. *Wants:* to keep the University out of Khalid's war: the emperor has asked for mages for the march on Dajilia, and she has until the spring to give him an answer that is neither yes nor no. *Fears:* that the breach is not as sealed as she says. *Seen by others:* "the gatekeeper".
 
-**Quintus Seranus.** Scholarch of the College of Philosophers of Preiacoria, about seventy. He is the author of the census of the 23 million people on no temple register.
+**Quintus Seranus.** Scholarch of the College of Philosophers of Preiacoria, about seventy. He is the author of the census of the 23 million people on no temple register. White-bearded, lame, cheerful, he lectures sitting down and argues standing up. *Power:* the College, its licensed print shops and its census, which every faith of the Marethar quotes and none accepts. *Wants:* to print the second part of his census, on the faiths' own registers, before he dies; three temples have asked the senate to forbid it, and the senate will vote after the matter of the consul. *Fears:* nothing, he says; his students say he fears dying with the book unprinted. *Seen by others:* "the counter of souls".
 
-**Appius Valdanus Arca.** Head of the priestly college of Pulbium at Marnorum. He claims primacy over the colleges of Preiacoria and Durtus, which do not grant it.
+**Appius Valdanus Arca.** Head of the priestly college of Pulbium at Marnorum. He claims primacy over the colleges of Preiacoria and Durtus, which do not grant it. About sixty-five, magnificent, a voice made for the temple, a memory made for precedents. *Power:* the college of Pulbium at Marnorum and its rites, which consecrate the emperors. *Wants:* to preside alone over the oath to Aemilian at the Feast of Lustration, as the sign of the primacy he claims. *Fears:* that Valerian invites the colleges of Preiacoria and Durtus to the rite. *Seen by others:* "the high flamen" by his own priests, with irony by the others.
 
-**The Archmage.** Head of the Order of Mages of Thalassia. The office is held by Pethira, of a priestly family of Allasia; few know it, and the Order prefers it so.
+**The Archmage.** Head of the Order of Mages of Thalassia. The office is held by Pethira, of a priestly family of Allasia; few know it, and the Order prefers it so. Pethira is about fifty, of a priestly family that has given the Order three archmages; she lives as a minor priestess of a palace shrine and receives the Order's masters in its storerooms. *Wants:* the listener of Caladir, or at least to hear him in the next storm; she believes the sea speaks in his voice of something the tablets record. *Fears:* that the houses of Allasia make the boy a toy, and that the Order's name is spoken in the doge's council. *Seen by others:* almost nobody sees her.
 
-# 4. Money and the Sea
+**The Eldest of Velhan.** The oldest of the druids of Dimilalica in the groves of Velhan, Ashania; man or woman, nobody outside the groves is sure, and the druids do not say. The Sword of Athelor I was given from Velhan, and the Diarchy's rites are not valid without the Eldest. *Wants:* that the Diarchy hold together against Premia's treaty, because the groves stand on the land Premia claims. *Fears:* a Premian court that rules on the groves as on any other property.
+
+# 5. Money and the Sea
 
 Merchants, bankers, guild heads and explorers. Money, trade and the guilds are in the Compendium, chapters 07 and 08.
 
-**Malik of Meshdad.** One of the richest merchants of the Marethar, with a trading empire of exotic spices and fine cloth that reaches every coast. He claims descent from the Malik of legend, the one of the Mute Scales, and there are scales on his coat of arms; nobody has ever seen proof of the descent, and nobody has ever dared ask for it.
+**Malik of Meshdad.** One of the richest merchants of the Marethar, with a trading empire of exotic spices and fine cloth that reaches every coast. He claims descent from the Malik of legend, the one of the Mute Scales, and there are scales on his coat of arms; nobody has ever seen proof of the descent, and nobody has ever dared ask for it. About fifty, large, generous, loud, dressed in the cloth he sells. *Power:* ships, caravans and warehouses on every coast, and debts owed to him by three sultans' families. *Wants:* to see Haddun ibn Sarraf lose the Guild's election this year, and to sit in his chair. *Fears:* the Black Hand, which has sent him a gift he did not ask for. *Seen by others:* "Malik of the Scales", to his face and behind his back.
 
-**Fadil the Alchemist.** An alchemist of Meshdad, famous for his discoveries: potions and elixirs that have improved the lives of the citizens of Meshdad and enriched the houses that fund him. He is one of the few alchemists of the Marethar able to produce true and repeatable effects. The merchant houses protect him like a treasure; the Black Hand, the bazaars say, protects him too.
+**Fadil the Alchemist.** An alchemist of Meshdad, famous for his discoveries: potions and elixirs that have improved the lives of the citizens of Meshdad and enriched the houses that fund him. He is one of the few alchemists of the Marethar able to produce true and repeatable effects. The merchant houses protect him like a treasure; the Black Hand, the bazaars say, protects him too. About forty-five, short, nervous, ink-stained, endlessly curious. *Wants:* a workshop of his own, out of the houses' reach; he is negotiating secretly with Sahra, physician of Arslan III, who offers Hamanian copper and freedom. *Fears:* the houses, who will not let him go, and the Black Hand, who protects him for reasons nobody has explained to him. *Seen by others:* "the bazaar's treasure".
 
-**Helesa.** Head of the most powerful merchant guild of the Thalassian communities, which controls much of the trade in fish, salt and pearls outside Allasia. A superb negotiator, she represents the interests of the scattered communities against the houses of Allasia, and for this the houses loathe and fear her.
+**Helesa.** Head of the most powerful merchant guild of the Thalassian communities, which controls much of the trade in fish, salt and pearls outside Allasia. A superb negotiator, she represents the interests of the scattered communities against the houses of Allasia, and for this the houses loathe and fear her. About fifty-five, broad, weather-beaten, a fishwife's daughter who became the most feared negotiator of the narrow seas. *Wants:* a seat on the doge's council for the communities outside Allasia, at the election of the next doge. *Fears:* that the houses choose a doge who will crush the guild. *Seen by others:* the houses call her "the fishwife"; the communities call her "mother".
 
-**Kyrran of Allasia.** A banker, he has financed many of Allasia's trading ventures and some of other people's wars. His bills of exchange are worth as much as the ducat in every port. His rivals say that he lent money to Linia, the League and Rashia in the same year.
+**Kyrran of Allasia.** A banker, he has financed many of Allasia's trading ventures and some of other people's wars. His bills of exchange are worth as much as the ducat in every port. His rivals say that he lent money to Linia, the League and Rashia in the same year. About sixty, quiet, precise, with a bank in every great port and a house in none. *Wants:* to be repaid by Linia before the census of the border provinces, which he suspects is the first step of a war that will need new loans. *Fears:* a war in which all his debtors lose. *Seen by others:* "the ducat's brother".
 
-**Zarah the Fearless.** A Lysandrian explorer, based at Lurocedina, known for her expeditions to the remotest lands of the Marethar. She works for whoever pays for the voyage: merchant houses, academies, once the Order of Mages. She has found ancient ruins and precious objects, and the tales credit her with deeds against legendary creatures, among them a fire dragon no scholar admits exists. Zarah neither confirms nor denies.
+**Zarah the Fearless.** A Lysandrian explorer, based at Lurocedina, known for her expeditions to the remotest lands of the Marethar. She works for whoever pays for the voyage: merchant houses, academies, once the Order of Mages. She has found ancient ruins and precious objects, and the tales credit her with deeds against legendary creatures, among them a fire dragon no scholar admits exists. Zarah neither confirms nor denies. About forty, lean, scarred, quick to laugh and slow to explain. *Wants:* money for her next expedition, to the eastern lands; the League will not pay for a voyage that might show others the way, and Allasia would pay too much for it. *Fears:* being bought. *Seen by others:* the taverns of Lurocedina tell stories about her; she drinks in other taverns.
 
-**The Arbiter of Savour.** President of the Merchants' Guild of Meshdad, elected every five years. The name changes; the power does not.
+**The Arbiter of Savour.** President of the Merchants' Guild of Meshdad, elected every five years. The name changes; the power does not. The present Arbiter is Haddun ibn Sarraf (chapter 3), who seeks a third term at this year's election.
 
-# 5. War and the Shadows
+# 6. War and the Shadows
 
 Generals, captains, spies and assassins. Armies and the brotherhoods are in the Compendium, chapters 04 and 08.
 
-**Varun ibn Ilet al-Khalduni.** A general of a house of Khaldun, member of the council of Emperor Khalid IV. About thirty years ago he commanded the campaign against the clans of the Qadmath, whose records the chancery of the Sect later revised. His honours are listed in full in the council's sealed rolls; the campaign is not.
+**Varun ibn Ilet al-Khalduni.** A general of a house of Khaldun, member of the council of Emperor Khalid IV. About thirty years ago he commanded the campaign against the clans of the Qadmath, whose records the chancery of the Sect later revised. His honours are listed in full in the council's sealed rolls; the campaign is not. About seventy, bald, upright, with a voice used to fortifications and an excellent memory for everything except the campaign of the Qadmath. *Wants:* to command the march on Dajilia, his last campaign, and to command it for Tahmir, whom he considers the only possible heir. *Fears:* that the clans of the Qadmath remember what the rolls do not. *Seen by others:* the army calls him "the old engineer"; the clans call him by a name of their own.
 
-**The Master of the Shadow.** Head of the Brotherhood of Assassins of Rashia. Nobody knows the face.
+**The Master of the Shadow.** Head of the Brotherhood of Assassins of Rashia. Nobody knows the face. The Brotherhood (Compendium, chapter 08) takes contracts from every court of the east, and the Master decides which. *Wants:* what the Brotherhood wants is never said. In the bazaars of Fahya it is said that the Master has refused a contract on one of Khalid's sons, and accepted one on the other.
 
-# 6. Figures of the Moment
+**Cuán mac Tréin.** About forty-five, Orethian captain of the free company of the Ford, three hundred foot and a hundred horse, hired by whoever pays at the Iron Fair. Scarred, cheerful, honest about money and about nothing else. *Wants:* a contract for the next season: Khalid's agents and Aram's have both made offers, and he will sign with the higher by the end of the Iron Fair. *Fears:* fighting other Orethians, which his men will not do. *Seen by others:* "the Ford", after his company.
+
+**Septimian Rocca.** About fifty, legate of the legion that garrisons the province of the Popular Prefect, a career soldier of no great family. *Wants:* clear orders, which Valerian has not given; he knows that whatever he does at the harvest will be blamed on him. *Fears:* marching on Aurelian citizens; not marching, and being replaced by someone who will. *Seen by others:* the Prefect's cities call him "the reluctant legate", and hope.
+
+**Lykon of Lurocedina.** About thirty, eldest son of Lysander, commander of a squadron of the League's fleet; brave, popular with the crews, careless with secrets. *Wants:* a war in which to earn his own name. *Fears:* being only his father's son. *Seen by others:* "the Navigator's boy".
+
+# 7. Figures of the Moment
 
 People whose story is happening now, each with what is at stake, the deadline and who stands on each side. The sovereigns' own aims are in chapter 2.
 
@@ -326,16 +396,188 @@ In every generation the sea chooses, in the Thalassian villages, someone who fal
 
 **On each side.** His family, who are poor and tempted; the priestess, who is old and stubborn; the houses, who are rich and patient; the Order, which is neither.
 
-# 7. Figures of the Past
+# 8. Ordinary Lives
+
+A few people of the six ordinary places of the Daybook, for stories that need someone below the great. The places are described in the Portolan and the Daybook; their great neighbours in the chapters before this one.
+
+**Tertullus Caprenus.** Of Valtrium, about fifty, a councillor of the town and the owner of its largest olive terraces; heavy, shrewd, generous to his clients, merciless to his debtors. He has paid for the pig roast of the Feast of Lustration three years running. *Wants:* to be elected magistrate of Valtrium at the next market-day election, against a younger rival backed by the college of priests. *Fears:* a bad olive year, and the Popular Prefect's ideas reaching the hill towns, where his clients would like them.
+
+**Nekhu-Senu.** Keeper of the dam of Senu at Per-Senu, about sixty, of the priestly caste, the third of his family to keep the sluice. Slow, kind, immovable, he knows every field the water reaches and every family that farms it. *Wants:* to keep the sharing of the water in his own hands, as it has always been, when the new sharing comes down from Hesuar before the next flood. *Fears:* that Hesqet, whom he taught, will be the one to take it from him.
+
+**Haniya bint Musaad.** Of Bir Sabiq, about seventy, the oldest woman of the clan al-Sabiq, who keeps the rules of the wells and recites the names of the dead on the double-moon nights. Small, sharp-tongued, the only person in the oasis who contradicts the clan chief. *Wants:* her grandson to pass the night of the Clay Lion at the end of the dry season, and the clan to swear to Aram II at the Desert Solstice. *Fears:* that Rashian agents, who have been buying horses in the oasis, are buying more than horses.
+
+**Phaidrys the Rope Maker.** Of Halmyra, about forty-five, head of the rope makers' guild of Lysandria, a big, loud, popular man who leads his guild to the assembly porch with banners and clubs. *Wants:* the best price for his guild's votes at the vote of the League's presidency; both Pheidippa and Lysander's agents have come to the rope walk. *Fears:* the caulkers' guild, which will vote the other way out of habit.
+
+**Tighearnán mac Fínnén.** Chief of Clann Lorcáin at Dún Lorcáin, about fifty-five, a sober, careful man who has kept his clan out of every feud of the last twenty years. His hillfort lies two days below Vorr, on the edge of the border valleys. *Wants:* to choose rightly before the Night of Thresholds: the three houses have asked Clann Lorcáin to bring its oath to their winter gathering, and the king has asked him to refuse. *Fears:* choosing at all.
+
+**Ossanthe.** Priestess of the shrine of Tylissara on the headland of Caladir, about seventy, the only person in the village who understands part of what the listener says in a storm. *Wants:* to keep Tiunos in the village through the season of storms. *Fears:* the gifts of the houses of Allasia, which Tiunos's family cannot refuse much longer.
+
+# 9. Figures of the Past
 
 The dead who are still talked about. Dates are as in the Compendium, chapter 02.
 
-**Ardan.** The clan chief who united the first Orethian valleys about 675 years ago and founded the house from which the kings of Tir Ardain descend. The kingdom bears his name; the archives of Sinnsiara keep his genealogy.
+**Ardan.** The clan chief who united the first Orethian valleys about 675 years ago and founded the house from which the kings of Tir Ardain descend. The kingdom bears his name; the archives of Sinnsiara keep his genealogy. The bards of Tir Ardain sing him as a giant who carried the first oath stone up the mountain on his back; the shamans of Sinnsiara, who keep his genealogy, say he was a small man with a large voice. Every king of Tir Ardain is measured against him, and every rebel claims his blood through a younger son.
 
-**Athelor I.** The founder of the Diarchy of Ashania. The legend of his Prowess is told at every Aurelian court; the Sword the druids gave him is the relic of the dynasty.
+**Athelor I.** The founder of the Diarchy of Ashania. The legend of his Prowess is told at every Aurelian court; the Sword the druids gave him is the relic of the dynasty. The Ashanian chronicles make him a knight of the forests who refused the crown of Linia and took the Diarchy with a wife of the hills; the Linian chronicles make him a rebel governor. Both agree that he shared the throne, and argue about whether he meant to.
 
-**Lysander the Navigator.** Hero of Lysandrian myth. He defeated the Sea Serpent and showed the first navigators the sacred routes of Thalassos.
+**Lysander the Navigator.** Hero of Lysandrian myth. He defeated the Sea Serpent and showed the first navigators the sacred routes of Thalassos. Every Lysandrian child knows the story; every shipowner of the League hangs a picture of the beheaded Serpent in his counting house. The present archon bears the name and the banner, and Lysandria says that the myth has never been used so hard.
 
-**Malik of legend.** A cunning merchant, hero of "Malik and the Mute Scales": with a pair of scales that never spoke, he deceived a king, a genie and a god, and died rich.
+**Malik of legend.** A cunning merchant, hero of "Malik and the Mute Scales": with a pair of scales that never spoke, he deceived a king, a genie and a god, and died rich. The tale is told in every bazaar of the east, and every teller adds a victim. Merchants swear "by the mute scales" when they mean that a price cannot be argued; Malik of Meshdad claims descent from him (chapter 5).
 
-**Aurel.** The Aurelian chronicler of the Chronicle of Aurel, the most copied history of the Aurelian world, and the most disputed.
+**Aurel.** The Aurelian chronicler of the Chronicle of Aurel, the most copied history of the Aurelian world, and the most disputed. The Chronicle is the source of most of what Aurelians believe about their past and of most of what others dispute; the College of Philosophers at Preiacoria keeps the oldest copy and lets nobody compare it with the others.
+
+**Marcian.** Only son of Valerian III, a general of the legions, who fell some fifteen years ago, at thirty-five, in the war of the borders, a campaign against the hill clans of the Serran passes. Linia remembers him as the emperor that might have been; his son Aemilian is measured against a statue.
+
+# 10. Ties
+
+Who is bound to whom, and how. Alliances between states are in the Compendium, chapter 04; this chapter gives the ties between persons, which do not always follow them.
+
+## Blood and Marriage
+
+| Person | Tie | Person |
+| ------------------- | ---------------- | --------------------------- |
+| Valerian III | grandfather of | Aemilian |
+| Marcian (dead) | father of | Aemilian |
+| Amaret III | mother of | Hesqet |
+| Khalid IV | father of | Tahmir ibn Khalid, Yusri ibn Khalid |
+| Lysander of Lurocedina | father of | Lykon of Lurocedina |
+| Cathal I mac Ardain | husband of | Brónach ní Fhlainn |
+| Cathal I mac Ardain | father of | Dáire mac Cathail |
+| Cathal I mac Ardain | foster brother of | Faolán of the Long Ford |
+| Loranis Kalyndos | grandfather of | Kydaron Kalyndos |
+| Farid II | father of | Nadhim, Raniya |
+| Aram II | half-brother of | Jalur |
+| Athelor IV and Elara | parents of | Elarne, Athor |
+| Arslan III | uncle of | Kerem |
+| Haniya bint Musaad | grandmother of | a youth of the al-Sabiq who faces the Clay Lion |
+
+## Service and Counsel
+
+| Person | Serves or counsels | Person |
+| -------------------- | -------------------- | ----------------------- |
+| Marcus Ostanius | chamberlain of | Valerian III |
+| Varun ibn Ilet al-Khalduni | general and counsellor of | Khalid IV; backs Tahmir ibn Khalid |
+| Faolán of the Long Ford | champion of | Cathal I mac Ardain |
+| Lavinia Orsena | secretary of | Julia Verus |
+| Eshara the Wise | counsellor of | Aram II |
+| Sahra | physician of | Arslan III |
+| Septimian Rocca | legate under | Valerian III |
+| Myrsilos of Lurocedina | secretly sells charts to | Loranis Kalyndos |
+
+## Rivals and Enemies
+
+| Person | Against | Over |
+| ------------------- | ------------------------ | ---------------------------- |
+| Valerian III | Quintilian Arvo, the Popular Prefect | The right of a province to choose its magistrate |
+| Tahmir ibn Khalid | Yusri ibn Khalid | The succession of Rashia |
+| Lysander of Lurocedina | Pheidippa of Lysandria | The presidency of the League |
+| Cathal I mac Ardain | Conla mac Odhráin | The title of king of the borders |
+| Julia Verus | Appianus Drusenus | The agrarian law and the second consulship |
+| Farid II | Haddun ibn Sarraf | The election of the Arbiter of Savour |
+| Malik of Meshdad | Haddun ibn Sarraf | The same election |
+| Loranis Kalyndos | Lysander of Lurocedina | The charts of the eastern routes |
+| Helesa | The houses of Allasia | A seat on the doge's council |
+| Kerem | Sahra | The ear of Arslan III |
+| Appius Valdanus Arca | The colleges of Preiacoria and Durtus | The primacy of Pulbium |
+| Nekhu-Senu | Hesqet | The sharing of the water at Per-Senu |
+| Ossanthe | The houses of Allasia; the Archmage | Tiunos, the listener of Caladir |
+
+## Debts and Bargains
+
+| Person | Owes or is owed | Person |
+| ------------------------ | -------------------- | ------------------------- |
+| Linia (Valerian III) | owes money to | Kyrran of Allasia |
+| Three families of sultans of Meshdad | owe money to | Malik of Meshdad |
+| Fadil the Alchemist | is protected, unasked, by | the Black Hand |
+| Fadil the Alchemist | negotiates in secret with | Sahra |
+| Cuán mac Tréin | has offers from | the agents of Khalid IV and of Aram II |
+| Phaidrys the Rope Maker | has offers from | the agents of Lysander and of Pheidippa |
+| Tighearnán mac Fínnén | is asked for his oath by | Conla mac Odhráin and by Cathal I |
+
+## Deadlines That Meet
+
+Several of these stories fall due at the same time:
+
+- **The opening of the sea, next spring:** the vote on Lysander's presidency; the Allasian ships that would use the stolen charts; Khalid's march, under the conjunction named by the astrologers.
+- **The next harvest:** the second election of the Popular Prefect; Septimian Rocca's orders.
+- **The next flood:** the new sharing of the water in Doria; Hesqet's consecration.
+- **The Night of Thresholds:** the winter gathering of the three houses of Tir Ardain; Tighearnán's choice.
+- **The Desert Solstice:** the oaths of the clans of Dajilia.
+- **This year:** the election of the Arbiter of Savour and the marriage of Raniya.
+- **Thirty days from the vanishing of Titianus Vello:** the second consulship of Premia and the agrarian law.
+- **The season of storms:** the listener of Caladir.
+- **The Feast of Lustration:** the oath to Aemilian.
+
+# 11. Index
+
+Every person with an entry, the chapter of the entry and the chapters that name them.
+
+| Person | Entry | Named in |
+| --------------------- | ------------ | --------------- |
+| Aemilian | 3 | 2, 3, 4, 9, 10 |
+| Amaret III | 2 | 2, 3, 10 |
+| Appianus Drusenus | 3 | 3, 7, 10 |
+| Appius Valdanus Arca | 4 | 4, 10 |
+| Aram II | 2 | 2, 3, 4, 8, 10 |
+| The Arbiter of Savour | 5 | 5 |
+| The Archmage | 4 | 4 |
+| Ardan | 9 | 2, 9 |
+| Arslan III | 2 | 2, 3, 5, 10 |
+| Athelor I | 9 | 2, 3, 4, 9, 10 |
+| Athelor IV and Elara | 2 | 2, 3, 10 |
+| Athor | 3 | 2, 3, 10 |
+| Aurel | 9 | 2, 6, 9 |
+| Brónach ní Fhlainn | 3 | 2, 3, 10 |
+| Cathal I mac Ardain | 2 | 2, 10 |
+| Conla mac Odhráin | 7 | 3, 7, 10 |
+| Cuán mac Tréin | 6 | 6, 10 |
+| Dáire mac Cathail | 3 | 2, 3, 10 |
+| Elarne | 3 | 2, 3, 10 |
+| The Eldest of Velhan | 4 | 4 |
+| Eshara the Wise | 4 | 2, 4, 10 |
+| Fadil the Alchemist | 5 | 5, 10 |
+| Faolán of the Long Ford | 3 | 2, 3, 10 |
+| Farid II | 2 | 2, 3, 10 |
+| Haddun ibn Sarraf | 3 | 3, 5, 10 |
+| Haniya bint Musaad | 8 | 8, 10 |
+| Helesa | 5 | 5, 10 |
+| Hesqet | 3 | 2, 3, 8, 10 |
+| Jalur | 3 | 2, 3, 10 |
+| Julia Verus | 2 | 2, 3, 7, 10 |
+| Kerem | 3 | 2, 3, 10 |
+| Khalid IV | 2 | 2, 3, 6, 10 |
+| Kydaron Kalyndos | 3 | 2, 3, 10 |
+| Kyrran of Allasia | 5 | 5, 10 |
+| Lavinia Orsena | 3 | 2, 3, 10 |
+| Loranis Kalyndos | 2 | 2, 7, 10 |
+| Lykon of Lurocedina | 6 | 6, 10 |
+| Lysander of Lurocedina | 2 | 2, 10 |
+| Lysander the Navigator | 9 | 2, 9 |
+| Lóchán mac Duibh | 7 | 7 |
+| Malik of legend | 9 | 5, 9 |
+| Malik of Meshdad | 5 | 5, 9, 10 |
+| Marcian | 9 | 9, 10 |
+| Marcus Ostanius | 3 | 2, 3, 10 |
+| The Master of the Shadow | 6 | 6 |
+| Myrsilos of Lurocedina | 7 | 7, 10 |
+| Nadhim | 3 | 2, 3, 10 |
+| Nekhu-Senu | 8 | 8, 10 |
+| Ossanthe | 8 | 8, 10 |
+| Phaidrys the Rope Maker | 8 | 8, 10 |
+| Pheidippa of Lysandria | 3 | 3, 10 |
+| Quintilian Arvo | 7 | 7, 10 |
+| Quintus Seranus | 4 | 4 |
+| Raniya | 3 | 2, 3, 10 |
+| Rukhsana bint Idris al-Fahyi | 4 | 4 |
+| Sahra | 3 | 2, 3, 5, 10 |
+| Sciath ní Mhuiredaigh | 7 | 7 |
+| Septimian Rocca | 6 | 6, 10 |
+| Tahmir ibn Khalid | 3 | 2, 3, 10 |
+| Tertullus Caprenus | 8 | 8 |
+| Tighearnán mac Fínnén | 8 | 8, 10 |
+| Titianus Vello | 7 | 7, 10 |
+| Tiunos | 7 | 7, 8, 10 |
+| Valerian III | 2 | 2, 3, 7, 9, 10 |
+| Varun ibn Ilet al-Khalduni | 6 | 2, 6, 10 |
+| Yusri ibn Khalid | 3 | 2, 3, 10 |
+| Zarah the Fearless | 5 | 5 |

@@ -1,7 +1,7 @@
 ---
 title: "The Marethar Compendium"
 subtitle: "How the world works"
-version: 2.20.0
+version: 2.21.0
 date: 2026-12-20
 latest_update: "Portraits, second edition begun: new Introduction (1)."
 author: Roberto Bisceglie
@@ -1797,6 +1797,10 @@ This work is released under the Creative Commons Attribution-ShareAlike 4.0 Inte
 ## Changelog
 
 The Compendium uses semantic versioning. A change that is not backward compatible (a renamed place, a moved date, a changed number that other texts rely on) raises the major version and gets a row in `REMAPPING.md`.
+
+### 2.21.0 (20 December 2026)
+
+- Portraits, second edition completed: Courts and Heirs (3); the figures of faith and learning (4), money and the sea (5), war and the shadows (6) enlarged, with new figures (the Eldest of Velhan, Haddun ibn Sarraf, Cuán mac Tréin, Septimian Rocca, Lykon of Lurocedina); Ordinary Lives in the six places of the Daybook (8); Figures of the Past enlarged, with Marcian and the war of the borders (9); Ties among the figures and the deadlines that meet (10); the Index (11).
 
 ### 2.20.0 (20 December 2026)
 
